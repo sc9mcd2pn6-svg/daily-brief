@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "AI selloff wipes $1 trillion — S&P and Dow enter correction after worst week since 2020"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "UK-EU landmark Brussels deal — food checks, youth mobility 100K/year, emissions trading from 2028"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Trump threatens overseas data-centre tax — 'tremendous tax' on US firms building AI abroad"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Update: Nvidia Alice Huang tied to Chinese military web; Hopper chip sales to China halted"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Gen Z student strike sweeps Europe Nov 20 — UK, France and Italy walk out over education and housing"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Trump weakened domestically post-APEC; cybersecurity chief Cairncross replaced after tech-outage cascade"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "Africa",
-    "headline": "Lagos data-centre boom hits energy wall — costs up 64% in 2026, grid supplies 3,000-4,000 MW nationwide"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "France",
-    "headline": "French students join European Nov 20 walkout — tuition, housing and jobs fuel new mobilisation"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "Lebanon",
-    "headline": "Lebanon IMF deal shifts to Q1 2027 — Jaber confirms first-quarter deadline; World Bank projects -6.4% GDP"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Russian Kh-101 missiles land in SE Poland — NATO calls grave violation, Rutte flies to Warsaw"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "Houthi missile strikes Saudi PIF tower, Riyadh's tallest — third night of Riyadh alerts, US Embassy warns"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "World",
-    "headline": "COP31 Antalya climate talks stall in overtime — draft drops all fossil-fuel language, 23 nations push back"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "Lebanon",
-    "headline": "Israel strikes Hezbollah Bekaa missile site; UNIFIL confirms withdrawal begins Dec 31"
-  },
-  {
-    "date": "2026-11-21",
-    "theme": "direct-impact-lebanon",
-    "headline": "Lebanon VAT Q3 2026 — MoF Decision 942/1 extends filing and payment deadline to 30 November 2026"
-  },
-  {
     "date": "2026-11-22",
     "theme": "World",
     "headline": "Iran's Guards destroy 2 US Patriot radars in Bahrain — 4th attack this week; Trump floats 'permanent deal'"
@@ -498,5 +428,70 @@
     "date": "2026-11-28",
     "theme": "Art",
     "headline": "Hoor Al-Qasimi appointed Venice Biennale 2028 director — first Arab woman to lead major international art event"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "World",
+    "headline": "Spain election day — PP+Vox targeting first right-wing majority since 2015; polls close tonight"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "World",
+    "headline": "Update: Iran-Gulf war — Trump year-end ultimatum; IRGC claims two tankers hit Hormuz mines Nov 26; Italians killed Kuwait"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "World",
+    "headline": "Russia AI ambitions crippled by war — Ukrainian data-centre strikes Oct 2026; chip sanctions isolate Moscow; LLMs lag US/China (NYT)"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "World",
+    "headline": "Trump-Xi Shenzhen APEC Nov 19: US-China agree dedicated AI-safety dialogue channel — first since 2023 Woodside summit"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "World",
+    "headline": "France: far-right vigilante groups clash in 10+ towns as months-long protest wave over austerity and immigration intensifies"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos Ports modernisation £746M (Apapa + Tin Can Island) — NPA flagged off Nov 26, 2026"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: FirstBank Nigeria 43-storey green HQ, Eko Atlantic Lagos — groundbreaking July 2026"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ndayane Port Senegal $1.2B DP World — dredging approved 2026, construction mobilising"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 32 days to mandate expiry — peacekeeping chief: 'major questions' over south; 7,500 troops, no replacement"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "Lebanon",
+    "headline": "Lebanon: >1M face acute food insecurity; World Bank projects -6.4% GDP 2026; $20B war damage total"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "Lebanon",
+    "headline": "Israel accuses LAF of failing to disarm Hezbollah; daily strikes continue; Lebanon-Israel framework talks stalled"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "direct-impact-lebanon",
+    "headline": "MoF Decision 956/1 (9 Nov 2026): salary-tax penalty reduction extended to 30 December 2026 — applies to all Lebanese entities"
+  },
+  {
+    "date": "2026-11-29",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: VAT Q3 2026 deadline tomorrow Monday 30 November — final cut-off, no extension on record; banks open Monday"
   }
 ]
