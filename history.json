@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "theme": "World",
-    "headline": "Update: COP31 collapses in Antalya — EU rejects text silent on fossil fuels; first UN climate summit to end without cover deal"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "World",
-    "headline": "Economist: AI bubble question deepens — who profits? Markets in correction; quasi-Riemann hypothesis solved by AI"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "World",
-    "headline": "Saudi Arabia's $1trn PIF in identity crisis — Neom writedowns, new-deal freeze, Iran war strains Gulf sovereigns"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "World",
-    "headline": "Update: Iran-Gulf war — Bahrain and Kuwait struck; US three carrier strike groups deployed; Trump floats permanent deal"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "World",
-    "headline": "Spain Nov 29 election: last polling day today — PP+Vox set for right-wing majority; Sánchez trailing"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: JW Marriott Lagos Victoria Island — 28-storey twin tower hotel and branded residences, procedural stage"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos MediPark Ikoyi hospital PPP — ₦48B, 140 beds, underway, June 2028 target"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: Côte d'Ivoire Abidjan sixth bridge PPP — Socoprim wins €305M toll concession"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Lebanon",
-    "headline": "Update: 38 days to UNIFIL mandate expiry — no replacement force agreed; south Lebanon security vacuum looming"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Lebanon",
-    "headline": "Beirut 2026 apartment prices: Achrafieh new builds up 10%+; transactions 25% below 2025; luxury thrives"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Real Estate",
-    "headline": "Saudi PIF megaproject retreat signals Gulf real-estate slowdown; Lagos data-centre wave holds as AI demand resilient"
-  },
-  {
-    "date": "2026-11-23",
-    "theme": "Art",
-    "headline": "Update: $2.4B auction week concludes — Blossoming Chestnut Trees and Van Gogh restitution saga resolved"
-  },
-  {
     "date": "2026-11-24",
     "theme": "World",
     "headline": "Jensen Huang reinstated as Nvidia CEO by Trump — S&P 500 +4.7%, Nvidia +31%; bipartisan Congressional backlash begins"
@@ -508,5 +448,75 @@
     "date": "2026-11-30",
     "theme": "Real Estate",
     "headline": "AI drives Manhattan office boom — strongest market since 2000 as AI companies race for NYC space (NYT)"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "direct-impact-lebanon",
+    "headline": "Lebanon bank strike Wednesday Dec 2 — plan all transactions today; Dec 15 bank correction deadline"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "World",
+    "headline": "Kim Jong-un arrives in Beijing for first China state visit — rebuffed Trump, chose Xi; North Korea-China axis tightens"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "World",
+    "headline": "Trump family 10+ Nvidia ties exposed — Huang gives private House testimony today; GOP civil war deepens after midterm wipeout"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "World",
+    "headline": "Economist: Middle East 2027 — less war, little real peace; Iran war long shadow on Gulf energy and security"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "World",
+    "headline": "Horn of Africa: four countries face simultaneous famine — worst crisis since 2022"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "World",
+    "headline": "Humanoid robots: Unitree Shanghai IPO surges 400%+ on debut; DeepSeek invests $20.8M"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: Digital Parks Africa NDC1 Lagos — carrier-neutral Tier IV data centre, Uptime engaged Sep 2026"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos Ojo General Hospital 280-bed 85% complete targeting Q1 2027; Somolu hospital 180-bed 15% foundation stage"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: Sujimoto Isabella de' Medici 49-storey luxury hotel Lagos — announced Oct 2026, pre-sales stage"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "France",
+    "headline": "France budget rejected by parliament — Lecornu government in crisis; general strike; Le Pen leads April 2027 polls"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 30 days to exit Dec 31 — Italy confirms post-mandate military presence; France, HRW call for replacement force"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "Lebanon",
+    "headline": "Update: Eisenkot Dec 6 deadline to form Israeli government — Netanyahu offer rejected; Lebanon ceasefire stability at stake"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Eurobond standoff enters ninth week — Dec 15 bank correction deadline; IMF programme Q1 2027"
+  },
+  {
+    "date": "2026-12-01",
+    "theme": "Real Estate",
+    "headline": "Beirut prime market: Achrafieh and Downtown resilient; total transactions -25% below 2025; UNIFIL uncertainty ahead"
   }
 ]
