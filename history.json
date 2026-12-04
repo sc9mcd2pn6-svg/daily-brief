@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Macy's Thanksgiving parade postponed in first 100-year change — storm with 58mph gusts grounds balloons, moves to Saturday"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Trump proposes sweeping new tariffs on China, Japan, EU — another attempt after Supreme Court struck down earlier round"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Shanghai party boss Chen Jining purged from Xi Jinping's top team — sudden, high-profile removal"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Starshield throttling Ukraine drones; Musk shifts blame to US government; Economist: strains belief anyone else gave the order"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Economist: Iran-Gulf 'long cold war' — talks stalled on 7-condition demand; Hormuz risk persists through 2027"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "World",
-    "headline": "Huawei convicted of stealing trade secrets in US federal trial — major DoJ victory"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Africa",
-    "headline": "BD lead: Côte d'Ivoire Yopougon University Hospital phase 2 — Bouygues/SETAO €95M, 21 months from July 2026"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Africa",
-    "headline": "BD lead: Côte d'Ivoire national data centre Abidjan — Cybastion $66M, US ExIm backed, 20%+ complete, 2027 target"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Africa",
-    "headline": "BD lead: Ferkessédougou Regional Hospital PPP, Côte d'Ivoire — EBID €80M, 150 beds, financing approved July 2026"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Eurobond standoff week five; banks open Mon–Fri except Wednesdays; next strike Dec 2"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Lebanon",
-    "headline": "Eisenkot ally says Israeli opposition making progress on government to oust Netanyahu — could change Lebanon ceasefire dynamics"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "Real Estate",
-    "headline": "London: 200-year St John's Wood barracks converted to 120 luxury residences"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Lebanon VAT Q3 deadline Nov 30 is a Monday (correction to yesterday) — effective cut-off is Monday 30 Nov, banks open"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "direct-impact-lebanon",
-    "headline": "Finance Minister proposes exempting industrialists from waste fee — draft covers customs codes 322/522"
-  },
-  {
-    "date": "2026-11-26",
-    "theme": "direct-impact-nigeria",
-    "headline": "Nigeria NRS e-invoicing: medium taxpayer enforcement from January 2027 — QSS must verify compliance now"
-  },
-  {
     "date": "2026-11-27",
     "theme": "World",
     "headline": "Economist cover: Humanoid robots capabilities doubling every 2 months — will displace builders, electricians; land and energy become far more valuable"
@@ -523,5 +448,65 @@
     "date": "2026-12-03",
     "theme": "bd-lead",
     "headline": "BD lead: Katcha LGA Hospital Niger State — 250-bed, public tender, construction start Jan 2027"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "World",
+    "headline": "Jensen Huang excoriated at Senate Banking — affair with Alice Huang (Chinese spy) acknowledged; subpoenas of board and personal comms promised"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "World",
+    "headline": "Economist cover: When China makes everything — 30% global manufacturing; democratic dependence on AI robots/drones is reckless"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "World",
+    "headline": "Bitcoin falls to $50,000 (two-year low) on AI encryption fears; NSA + 8 tech giants urge post-quantum migration"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "World",
+    "headline": "Update: Eisenkot 48 hours to Dec 6 Knesset vote — Lebanon ceasefire fate uncertain; ultra-Orthodox parties hold swing votes"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "World",
+    "headline": "America's population may shrink in 2026 for first time in a century — Trump immigration crackdown; CBO: deaths > births from 2030"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "France",
+    "headline": "Update: Lecornu Dec 17 Article 49.3 or emergency ordinance deadline; Le Pen leads 2027 presidential election at 35%"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "bd-lead",
+    "headline": "BD lead: INFRAGORA Global Capital Lagos Free Zone ~$1B AI-ready data centre campus — CBN data-localisation deadline driver; feasibility stage"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "bd-lead",
+    "headline": "BD lead: MTN Nigeria Ikeja Phase 2 — $240–250M AI-optimised GPU data centre expansion; H2 2026"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "bd-lead",
+    "headline": "BD lead: Tetracore + Huawei 20MW gas-fired data centre, Atakobo Ogun State — $400M, 10–12 month construction"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 27 days to Dec 31 — Italy staying post-mandate; no replacement force; Dec 6 vote is pivotal"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Dec 15 correction deadline 11 days; IMF Q1 2027 on track; no new BdL circular"
+  },
+  {
+    "date": "2026-12-04",
+    "theme": "direct-impact-lebanon",
+    "headline": "Lebanon 2027 draft budget: MoF proposes raising flat import tax on holding and offshore companies — draft only, not yet voted"
   }
 ]
