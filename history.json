@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "Economist cover: Humanoid robots capabilities doubling every 2 months — will displace builders, electricians; land and energy become far more valuable"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "Trump imposes 10–12.5% tariffs on dozens of countries as 10% stopgap expires"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "Update: Israeli opposition sets Dec 6 hard deadline — Eisenkot allies say on track to oust Netanyahu"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "Spain election Nov 29: PP-Vox polling for first right-wing majority in a decade"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "Update: Anthropic ANT continues to slide — NYT warns IPO drop could hurt all AI tech startups"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "World",
-    "headline": "ECB: Lagarde confirmed Feb 7 2027 exit; succession race enters December crunch"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "Africa",
-    "headline": "Africa CDC director faces revolt amid Ebola crisis — fund mismanagement and intimidation alleged"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "bd-lead",
-    "headline": "BD lead: Airtel Africa Nxtra 38MW Hyperscale Data Centre, Eko Atlantic Lagos — $120M, construction underway"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "bd-lead",
-    "headline": "BD lead: Open Access Data Centres $240M 24MW Tier IV campus, Lagos — dual 12MW phases in development"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ogun Deep Seaport groundbreaking November 2026; Bakassi seaport (Cross River) broke ground Nov 13"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL mandate confirmed Dec 31 — 34 days to exit, no successor force agreed"
-  },
-  {
-    "date": "2026-11-27",
-    "theme": "Lebanon",
-    "headline": "Lebanon bank-MoF standoff deepens; Eurobond tax dispute, Dec 15 revised deadline; IMF program firmly Q1 2027"
-  },
-  {
     "date": "2026-11-28",
     "theme": "World",
     "headline": "Update: Iran-Gulf — Trump warns of nuclear strikes on Iran sites; Italian victims in Kuwait drone attack; Iran vows to break blockade"
@@ -508,5 +448,65 @@
     "date": "2026-12-04",
     "theme": "direct-impact-lebanon",
     "headline": "Lebanon 2027 draft budget: MoF proposes raising flat import tax on holding and offshore companies — draft only, not yet voted"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "Fort Hood execution by firing squad today — first US military execution since 1961"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "US economy sheds 6,000 jobs in November — first negative since pandemic; Fed rate hike next week"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "Chinese AI hackers breach CIA, FBI and Agriculture Department systems"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "Update: Eisenkot Dec 6 deadline tomorrow — six Bennett MPs defect to join talks"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "Eric Trump launches VC fund with direct access to government and sovereign wealth funds"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "World",
+    "headline": "John Bolton sentenced to 6 months prison for mishandling classified information"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Bank-MoF Eurobond tax standoff — joint auditing committee formed Dec 4; Dec 15 unchanged but strikes may ease"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "bd-lead",
+    "headline": "BD lead: Nigeria FG opens financial bids for 10 major highways including Lagos-Calabar Coastal Highway Section 1"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "bd-lead",
+    "headline": "BD lead: Economist — AI criminals hijacking data-centre cargo globally; impacts Nigeria DC supply chains"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "France",
+    "headline": "Update: France 2027 budget — Senate vote Dec 9; Lecornu weighing Article 49.3; Le Pen polls 35%"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Lebanon",
+    "headline": "Update: Lebanon Bank-MoF joint committee formed Dec 4 — ABL to decide on Wednesday strikes"
+  },
+  {
+    "date": "2026-12-05",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 26 days to Dec 31 — France/Italy pushing multinational successor force; Italy staying post-mandate"
   }
 ]
