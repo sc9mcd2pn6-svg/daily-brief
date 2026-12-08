@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Lebanon VAT Q3 2026 deadline IS TODAY Nov 30 — final cut-off, banks open; next strike Dec 2"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "Spain PP+Vox wins 184 seats — first right-wing majority since 2015; Sánchez era ends"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "Netanyahu offers Eisenkot PM role in unity government — Eisenkot calls it a trick (NYT)"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "ECB: Hernández de Cos confirmed as new ECB president — succeeds Lagarde Feb 7, 2027"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "Economist World Ahead 2027: AI unstoppable rise will clash with Trumpism's retreat"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "Nvidia Huang Senate testimony Dec 1 (closed) and Dec 3 (public) on Megaspeed China chip smuggling"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "World",
-    "headline": "Two million children lose food stamps under Republican domestic policy bill (NYT)"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "bd-lead",
-    "headline": "BD lead: Niger State $41M construction — hotel-to-hospital conversion + government HQ, Minna"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "bd-lead",
-    "headline": "BD lead: Kasi Cloud LOS1, Lekki Lagos — 100MW data centre, 4-ha site, 6 subsea cable stations"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "bd-lead",
-    "headline": "BD lead: Abidjan-Lagos Corridor Highway $15.6B, 6-country motorway, construction 2026-2030"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "France",
-    "headline": "France: Lecornu 1.6% minimum wage hike Dec 1 rejected by unions; protests deepen; Le Pen leads 2027"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 31 days to mandate expiry; Aoun says direct talks with Israel not surrender"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Lebanon",
-    "headline": "Lebanese Parliament passes amendments to bank restructuring law — IMF milestone"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Lebanon",
-    "headline": "Lebanon Eurobond prices hold firm despite security concerns; Bank Audi sees IMF progress signals"
-  },
-  {
-    "date": "2026-11-30",
-    "theme": "Real Estate",
-    "headline": "AI drives Manhattan office boom — strongest market since 2000 as AI companies race for NYC space (NYT)"
-  },
-  {
     "date": "2026-12-01",
     "theme": "direct-impact-lebanon",
     "headline": "Lebanon bank strike Wednesday Dec 2 — plan all transactions today; Dec 15 bank correction deadline"
@@ -508,5 +433,70 @@
     "date": "2026-12-07",
     "theme": "bd-lead",
     "headline": "BD lead: Raxio Abidjan data centre groundbreaking, Côte d'Ivoire — first carrier-neutral facility"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "Nvidia top lawyer Teter contradicts CEO Jensen Huang in Senate testimony on export controls — rift now on record; NDAA push"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "Update: Eisenkot confidence vote due this week — minority government; Lebanon ceasefire implications"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "NASA Roman Space Telescope confirmed for 2027 launch — dark energy, exoplanet wide-field survey"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "AOC launches progressive Senate challenge to Schumer — New York primary 2026"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "Houthis fire missile at Riyadh — Saudi Arabia intercepts; Strait of Hormuz escalation"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "World",
+    "headline": "Vietnam signs Trump Tower Hanoi deal — $1.5B, 100 floors, state approval"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "Africa",
+    "headline": "Nigeria: 50+ killed in coordinated gunmen raids on Bassa/Riyom LGAs — Fulani-Kambari reprisal cycle"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "bd-lead",
+    "headline": "BD lead: Sahara Power $12M Lagos Ajah/Ibeju-Lekki solar+battery IPP — Q1 2027 procurement active"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos Ilubirin mixed-use 1,500 units waterfront housing — public-private, procurement active"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "France",
+    "headline": "Update: France Senate solemn vote Dec 9 on 2027 budget — Lecornu Article 49.3 deadline Dec 17"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "Lebanon",
+    "headline": "Update: Jaber Geneva talks Dec 7; bank-MoF Dec 15 standoff 7 days; ABL joint committee"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 23 days to Dec 31 — no successor force; Italy/France post-mandate positions"
+  },
+  {
+    "date": "2026-12-08",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN market structure compliance deadline Dec 31 2026; NCC data localization Jan 1 2027"
   }
 ]
