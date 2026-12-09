@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "theme": "direct-impact-lebanon",
-    "headline": "Lebanon bank strike Wednesday Dec 2 — plan all transactions today; Dec 15 bank correction deadline"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "World",
-    "headline": "Kim Jong-un arrives in Beijing for first China state visit — rebuffed Trump, chose Xi; North Korea-China axis tightens"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "World",
-    "headline": "Trump family 10+ Nvidia ties exposed — Huang gives private House testimony today; GOP civil war deepens after midterm wipeout"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "World",
-    "headline": "Economist: Middle East 2027 — less war, little real peace; Iran war long shadow on Gulf energy and security"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "World",
-    "headline": "Horn of Africa: four countries face simultaneous famine — worst crisis since 2022"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "World",
-    "headline": "Humanoid robots: Unitree Shanghai IPO surges 400%+ on debut; DeepSeek invests $20.8M"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "bd-lead",
-    "headline": "BD lead: Digital Parks Africa NDC1 Lagos — carrier-neutral Tier IV data centre, Uptime engaged Sep 2026"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos Ojo General Hospital 280-bed 85% complete targeting Q1 2027; Somolu hospital 180-bed 15% foundation stage"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "bd-lead",
-    "headline": "BD lead: Sujimoto Isabella de' Medici 49-storey luxury hotel Lagos — announced Oct 2026, pre-sales stage"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "France",
-    "headline": "France budget rejected by parliament — Lecornu government in crisis; general strike; Le Pen leads April 2027 polls"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 30 days to exit Dec 31 — Italy confirms post-mandate military presence; France, HRW call for replacement force"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "Lebanon",
-    "headline": "Update: Eisenkot Dec 6 deadline to form Israeli government — Netanyahu offer rejected; Lebanon ceasefire stability at stake"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Eurobond standoff enters ninth week — Dec 15 bank correction deadline; IMF programme Q1 2027"
-  },
-  {
-    "date": "2026-12-01",
-    "theme": "Real Estate",
-    "headline": "Beirut prime market: Achrafieh and Downtown resilient; total transactions -25% below 2025; UNIFIL uncertainty ahead"
-  },
-  {
     "date": "2026-12-02",
     "theme": "World",
     "headline": "Update: Eisenkot strikes coalition agreements — Dec 6 vote; Netanyahu ouster imminent"
@@ -122,7 +52,7 @@
   {
     "date": "2026-12-02",
     "theme": "direct-impact-lebanon",
-    "headline": "Update: Banks closed today Wednesday Dec 2 — open Thursday; Dec 15 deadline unchanged"
+    "headline": "Update: Banks closed Wednesday Dec 2 — open Thursday; Dec 15 deadline unchanged"
   },
   {
     "date": "2026-12-02",
@@ -498,5 +428,85 @@
     "date": "2026-12-08",
     "theme": "direct-impact-nigeria",
     "headline": "CBN market structure compliance deadline Dec 31 2026; NCC data localization Jan 1 2027"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "AfD's Ulrich Siegmund elected Germany's first far-right state premier since WWII — Saxony-Anhalt second-round vote 44-25"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "Fed rate hike today Dec 9-10 — S&P 500 7,257 (+0.48%), Dow 50,739 (+318 pts), markets rallied Dec 8 in anticipation"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "Update: Eisenkot coalition locked Dec 6 — Bennett finance minister, Lapid FM; Knesset confidence vote this week"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "Pakistan Reko Diq: Baloch separatists attack Barrick copper/gold mine — 8 dead, 24 hostages; army retakes site Dec 5"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "US moves to oust Canada from key American-led military exercises — Hegseth Nov 2026 classified directive"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "World",
+    "headline": "Economist: Is Bitcoin dead? Cryptography breakthrough could be final nail; NSA urges post-quantum migration"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "France",
+    "headline": "Update: France 2027 budget — Senate solemn vote Dec 9; Lecornu Article 49.3 deadline Dec 17"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "bd-lead",
+    "headline": "BD lead: Airtel Africa Nxtra data centre Eko Atlantic Lagos — $120M hyperscale, under construction, 2028"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "bd-lead",
+    "headline": "BD lead: NCDMB/Radisson/Edison Yenagoa hotel — Dec 2026 opening target, final commissioning stage"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "bd-lead",
+    "headline": "BD lead: CityGate Towers Abuja — MetroDec Engineering appointed; twin towers Asokoro, MEP tender approaching"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Africa",
+    "headline": "AI data-centre power hunger: Colossus 2 / xAI Memphis runs 59 gas turbines without permits; pollution controversy"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Dec 15 deadline 6 days away — joint committee; no extension yet; front-load payments before Dec 10"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 22 days to Dec 31 — Eisenkot formation could reset withdrawal terms; Italy confirmed post-mandate"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Three Lebanese deadlines converge — Dec 15 bank correction, Dec 30 penalty window, Dec 31 1% capital-gains rate expires"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Art",
+    "headline": "Michael Jackson 'Thriller' jacket sells $13M Abu Dhabi auction"
+  },
+  {
+    "date": "2026-12-09",
+    "theme": "Art",
+    "headline": "Golden Globes 2027 — 'The Odyssey' leads 9 nods; ceremony Jan 10 2027; Nikki Glaser hosts"
   }
 ]
