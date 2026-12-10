@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "theme": "World",
-    "headline": "Update: Eisenkot strikes coalition agreements — Dec 6 vote; Netanyahu ouster imminent"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "World",
-    "headline": "Schumer reelected Senate majority leader 38-12 — first contested vote in 40 years"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "World",
-    "headline": "Economist: US chip controls to hit China AI hard — temporary effect before indigenous alternative"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "World",
-    "headline": "Oxford Word of Year 2026: Slopaganda — AI-generated fake political messaging"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "World",
-    "headline": "US military kills 6 in Caribbean boat strike — 250+ killed since anti-smuggling campaign began"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos MediPark 140-bed hospital PPP, Ikoyi — ₦48B; MEP package ahead"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "bd-lead",
-    "headline": "BD lead: JW Marriott Lagos 28-storey twin tower, Victoria Island — 245 units, early procurement"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 29 days to mandate expiry — Italy staying; Eisenkot Dec 6 key variable"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "Lebanon",
-    "headline": "Lebanon IMF programme Q1 2027; bank-MoF Dec 15 deadline; Eurobond resilient"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "Sport",
-    "headline": "MLB lockout begins — CBA expires Dec 1; salary cap fight; 2027 season at risk"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Banks closed Wednesday Dec 2 — open Thursday; Dec 15 deadline unchanged"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "direct-impact-lebanon",
-    "headline": "Tax penalty reduction window closing Dec 30 — MoF Decision 642/1; all Lebanese entities"
-  },
-  {
-    "date": "2026-12-02",
-    "theme": "direct-impact-lebanon",
-    "headline": "1% capital gains rate on non-residential property expires Dec 31 2026 — standard rate resumes 2027"
-  },
-  {
     "date": "2026-12-03",
     "theme": "World",
     "headline": "Warren Buffett dies at 96 — Oracle of Omaha and world's greatest investor; $160B fortune; Greg Abel CEO, Howard Buffett chairman"
@@ -102,7 +37,7 @@
   {
     "date": "2026-12-03",
     "theme": "Lebanon",
-    "headline": "Update: UNIFIL 28 days to Dec 31 expiry; Eisenkot Lebanon stance unknown; ceasefire talks stalled"
+    "headline": "Update: UNIFIL 28 days to Dec 31; Eisenkot Lebanon stance unknown; ceasefire talks stalled"
   },
   {
     "date": "2026-12-03",
@@ -508,5 +443,80 @@
     "date": "2026-12-09",
     "theme": "Art",
     "headline": "Golden Globes 2027 — 'The Odyssey' leads 9 nods; ceremony Jan 10 2027; Nikki Glaser hosts"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "World",
+    "headline": "Fed confirms rate hike to just over 4% — two more planned 2027; Trump pushed back directly to governors"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "World",
+    "headline": "Supreme Court sceptical of third-country deportations — Gorsuch 'bare bones', Kavanaugh 'why not 72 hours?'"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "World",
+    "headline": "Economist: CIA gathering corporate intelligence for US businesses to compete with China — radical break with policy"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "World",
+    "headline": "Update: Eisenkot minority government — confidence vote by Dec 13; Bennett FM Lapid; Lebanon implications"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "World",
+    "headline": "Hamas reasserts Gaza control through shakedowns and threats — NYT 50-interview investigation"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "France",
+    "headline": "INSEE confirms France in recession — Q3 -0.2%; poverty 5.6M record; gas up 5.8%; Le Pen polls 31.8%"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Africa",
+    "headline": "Nigeria Q3 2026 GDP 4.99% — fastest since 2021; full-year on track above 4%"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "bd-lead",
+    "headline": "BD lead: INFRAGORA/AFRIDATA $1B data centre Lagos Free Zone — Heads of Terms signed Dec 1; USTDA grant secured"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ghana Takoradi $137M ship repair facility — President Mahama groundbreaking Nov 11; MEP ahead H1 2027"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Dec 15 deadline 5 days — joint committee active; Wednesday strike possible"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Lebanon",
+    "headline": "Cabinet green-lights Hezbollah disarmament Phase 2 — Shiite ministers walk out; army on standby"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 21 days to Dec 31 — Eisenkot formation may reset withdrawal terms"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Three Lebanese deadlines now 5/20/21 days away — Dec 15 bank MoF, Dec 30 penalty window, Dec 31 property tax"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria Revenue Service replaces FIRS Jan 1 2027 — Finance Minister signed enabling instruments Nov 30"
+  },
+  {
+    "date": "2026-12-10",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN FX: remittance aggregators Jan 1 2027 deadline to regularise arrangements with unlicensed MTOs"
   }
 ]
