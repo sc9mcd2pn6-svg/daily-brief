@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "Warren Buffett dies at 96 — Oracle of Omaha and world's greatest investor; $160B fortune; Greg Abel CEO, Howard Buffett chairman"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "Update: Hormuz fighting at highest intensity since summer — 15 ships hit Nov, 8 US drones downed; US warplanes striking every other day"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "Update: Eisenkot Dec 6 Knesset vote; Lebanon ceasefire talks on hold; UNIFIL 28 days to Dec 31"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "US Supreme Court skeptical of AR-15 assault weapons bans — could affect 10+ jurisdictions"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "Congress passes sweeping US energy infrastructure bill — biggest environmental law rewrite in a generation"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "World",
-    "headline": "Global warming tops 2°C above pre-industrial for 2 weeks — no modern precedent; Anthropic finds encryption weakness (Economist)"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "France",
-    "headline": "Update: France 2027 budget rejected 458-0; Art 49.3 or ordinance deadline Dec 17; Le Pen leading 2027"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 28 days to Dec 31; Eisenkot Lebanon stance unknown; ceasefire talks stalled"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Dec 15 correction deadline 12 days; IMF Q1 2027; parliament passed bank restructuring amendments Nov 30"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "Real Estate",
-    "headline": "Beirut 2026 price survey: Achrafieh ~$3,700/sqm, Downtown ~$6,400/sqm; transactions -25%; prices hold"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "bd-lead",
-    "headline": "BD lead: US Consulate Lagos $319M — Pernix Federal, Eko Atlantic, design-build, completion 2027"
-  },
-  {
-    "date": "2026-12-03",
-    "theme": "bd-lead",
-    "headline": "BD lead: Katcha LGA Hospital Niger State — 250-bed, public tender, construction start Jan 2027"
-  },
-  {
     "date": "2026-12-04",
     "theme": "World",
     "headline": "Jensen Huang excoriated at Senate Banking — affair with Alice Huang (Chinese spy) acknowledged; subpoenas of board and personal comms promised"
@@ -518,5 +458,75 @@
     "date": "2026-12-10",
     "theme": "direct-impact-nigeria",
     "headline": "CBN FX: remittance aggregators Jan 1 2027 deadline to regularise arrangements with unlicensed MTOs"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "Eisenkot sworn in as Israeli PM — Netanyahu ousted Dec 10; Bennett FM; Lebanon ceasefire and UNIFIL terms may reset"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "War in space: US-China space-based weapon risk confirmed — Air Force Secretary warns; Economist lead story"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "US inflation + S&P 500 falls nearly 3% Dec 10 — post-Fed rate hike sell-off; NYT confirmed"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "November 2026 hottest month ever recorded — 2°C above pre-industrial for entire month"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "US commander warns Iran: 'miscalculation' risk as CENTCOM posture shifts with Hormuz tension"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "World",
+    "headline": "Nvidia shifts to lease-only model for high-end GPUs — no outright purchases above $100K class"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "France",
+    "headline": "Lecornu triggers Article 49.3 Dec 8 on PLFSS (social security budget) — no-confidence vote; Dec 17 state budget deadline"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Lebanon",
+    "headline": "Eisenkot as Israeli PM resets Lebanon ceasefire and UNIFIL withdrawal dynamics — 20 days to Dec 31"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Dec 15 deadline 4 days — joint committee; no extension announced"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos MediPark 140-bed hospital Ikeja — 7-storey, public-private, procurement Q1 2027"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "bd-lead",
+    "headline": "BD lead: JW Marriott Victoria Island Lagos 28-storey — $310M, Marriott/Landmark Group, 2028 completion"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "bd-lead",
+    "headline": "BD lead: Novotel Victoria Island Lagos 170-key — AccorInvest/$180M, planning stage, 2027 procurement"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "bd-lead",
+    "headline": "BD lead: Abuja City Walk $1.5B mixed-use — 4 towers Maitama district, MEP package approaching 2027"
+  },
+  {
+    "date": "2026-12-11",
+    "theme": "Real Estate",
+    "headline": "US existing home sales plunge to 2010 low — NAR Oct 2026; 10-yr mortgage 7.9%; buyer strike"
   }
 ]
