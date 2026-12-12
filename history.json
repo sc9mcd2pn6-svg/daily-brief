@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "theme": "World",
-    "headline": "Jensen Huang excoriated at Senate Banking — affair with Alice Huang (Chinese spy) acknowledged; subpoenas of board and personal comms promised"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "World",
-    "headline": "Economist cover: When China makes everything — 30% global manufacturing; democratic dependence on AI robots/drones is reckless"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "World",
-    "headline": "Bitcoin falls to $50,000 (two-year low) on AI encryption fears; NSA + 8 tech giants urge post-quantum migration"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "World",
-    "headline": "Update: Eisenkot 48 hours to Dec 6 Knesset vote — Lebanon ceasefire fate uncertain; ultra-Orthodox parties hold swing votes"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "World",
-    "headline": "America's population may shrink in 2026 for first time in a century — Trump immigration crackdown; CBO: deaths > births from 2030"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "France",
-    "headline": "Update: Lecornu Dec 17 Article 49.3 or emergency ordinance deadline; Le Pen leads 2027 presidential election at 35%"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "bd-lead",
-    "headline": "BD lead: INFRAGORA Global Capital Lagos Free Zone ~$1B AI-ready data centre campus — CBN data-localisation deadline driver; feasibility stage"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "bd-lead",
-    "headline": "BD lead: MTN Nigeria Ikeja Phase 2 — $240–250M AI-optimised GPU data centre expansion; H2 2026"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "bd-lead",
-    "headline": "BD lead: Tetracore + Huawei 20MW gas-fired data centre, Atakobo Ogun State — $400M, 10–12 month construction"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 27 days to Dec 31 — Italy staying post-mandate; no replacement force; Dec 6 vote is pivotal"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Dec 15 correction deadline 11 days; IMF Q1 2027 on track; no new BdL circular"
-  },
-  {
-    "date": "2026-12-04",
-    "theme": "direct-impact-lebanon",
-    "headline": "Lebanon 2027 draft budget: MoF proposes raising flat import tax on holding and offshore companies — draft only, not yet voted"
-  },
-  {
     "date": "2026-12-05",
     "theme": "World",
     "headline": "Fort Hood execution by firing squad today — first US military execution since 1961"
@@ -528,5 +468,75 @@
     "date": "2026-12-11",
     "theme": "Real Estate",
     "headline": "US existing home sales plunge to 2010 low — NAR Oct 2026; 10-yr mortgage 7.9%; buyer strike"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "World",
+    "headline": "Milwaukee mosque shooting — 1 dead, targeted anti-Muslim hate attack, gunman killed by armed bystander"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "World",
+    "headline": "Kyiv car bomb kills 4 Ukrainian soldiers — Economist: Putin's agents back at work, violent new phase"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "World",
+    "headline": "Senate passes stopgap to avert shutdown through March 19; S&P 500 and Dow post worst week in months"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "World",
+    "headline": "US escalates Cuba pressure — exile offer to Havana leadership, military threat"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "World",
+    "headline": "Eisenkot first moves: settler crackdown ordered in West Bank; US Democrats pivot on Israel"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "France",
+    "headline": "Update: France budget Dec 17 deadline 5 days — Lecornu 49.3 on PLFSS; state budget still unresolved"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ritz-Carlton Lagos — Marriott + Wheelbarrow Dec 9 agreement, Victoria Island twin towers"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "bd-lead",
+    "headline": "BD lead: Abidjan-Lagos Corridor $15.6B highway — construction 2026-2030, AfDB-backed"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Lebanon",
+    "headline": "Update: Bank-MoF Dec 15 deadline 3 days — no resolution; joint committee; potential strike risk"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 19 days to Dec 31 — Eisenkot may reset terms; Italy staying; no successor force"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Art",
+    "headline": "Guggenheim Abu Dhabi opens Dec 11 — Frank Gehry's final landmark, $1B+, 11,600 sqm gallery"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "Art",
+    "headline": "Princess Diana revenge dress $5.8M at auction — Santiago Museo de la Moda, record price"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Capital gains 1% rate on real estate expires Dec 31, 2026 — 19 days, no extension found"
+  },
+  {
+    "date": "2026-12-12",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: VAT penalty settlement Dec 30 (Decision 1024/1) — 18 days"
   }
 ]
