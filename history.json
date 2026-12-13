@@ -1,65 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "Fort Hood execution by firing squad today — first US military execution since 1961"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "US economy sheds 6,000 jobs in November — first negative since pandemic; Fed rate hike next week"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "Chinese AI hackers breach CIA, FBI and Agriculture Department systems"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "Update: Eisenkot Dec 6 deadline tomorrow — six Bennett MPs defect to join talks"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "Eric Trump launches VC fund with direct access to government and sovereign wealth funds"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "World",
-    "headline": "John Bolton sentenced to 6 months prison for mishandling classified information"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Bank-MoF Eurobond tax standoff — joint auditing committee formed Dec 4; Dec 15 unchanged but strikes may ease"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "bd-lead",
-    "headline": "BD lead: Nigeria FG opens financial bids for 10 major highways including Lagos-Calabar Coastal Highway Section 1"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "bd-lead",
-    "headline": "BD lead: Economist — AI criminals hijacking data-centre cargo globally; impacts Nigeria DC supply chains"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "France",
-    "headline": "Update: France 2027 budget — Senate vote Dec 9; Lecornu weighing Article 49.3; Le Pen polls 35%"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Lebanon",
-    "headline": "Update: Lebanon Bank-MoF joint committee formed Dec 4 — ABL to decide on Wednesday strikes"
-  },
-  {
-    "date": "2026-12-05",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 26 days to Dec 31 — France/Italy pushing multinational successor force; Italy staying post-mandate"
-  },
-  {
     "date": "2026-12-06",
     "theme": "World",
     "headline": "Update: Eisenkot Dec 6 deadline TODAY — minority government vote due; six Bennett defectors; Arab-party abstention the pivot"
@@ -538,5 +478,65 @@
     "date": "2026-12-12",
     "theme": "direct-impact-lebanon",
     "headline": "Reminder: VAT penalty settlement Dec 30 (Decision 1024/1) — 18 days"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "World",
+    "headline": "AI cyberattack on 25 US states' unemployment systems — Maryland emergency declared, DOJ investigating, began Dec 4"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "World",
+    "headline": "Modi-Canada CEPA 99% done per envoy; first bilateral visit since 2015; Carney signs deals worth billions Dec 11-12"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "World",
+    "headline": "Latvia revoking exiled Russian journalists' residence permits since October 2026 — RSF alarmed; Meduza and Novaya Gazeta Europe affected"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "World",
+    "headline": "Breaking/unverified: Serbia defense facility explosion Dec 13 — single-sourced, not confirmed by tier-1 outlets"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "France",
+    "headline": "Update: France Dec 17 state budget deadline 4 days — Lecornu 49.3 on PLFSS; Lisnard rising in presidential polls"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Lebanon",
+    "headline": "ABL suspended bank strike after Finance Minister meeting Dec 8; Dec 15 MoF deadline 2 days — resolution or enforcement Monday"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 18 days to Dec 31 mandate end — Eisenkot posture key variable; no successor force agreed"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "Lebanon",
+    "headline": "Beirut real estate: transactions -25.54% year-on-year through July; new-build prices up 10%; luxury demand from Gulf buyers holds"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Three Lebanese deadlines — Dec 15 bank MoF (2 days), Dec 30 VAT penalty (17 days), Dec 31 1% capital-gains rate (18 days)"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria VASP Tax Portal integration deadline Dec 31 2026 — NRS / Finance Act 2023 implementation"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "bd-lead",
+    "headline": "BD lead: Digital Parks Africa Nigeria DC1 Lagos announced Sept 2026 — first Lagos data centre in planned Nigeria footprint"
+  },
+  {
+    "date": "2026-12-13",
+    "theme": "bd-lead",
+    "headline": "BD lead: Bargny-Sendou port Senegal nearing completion — first independent deepwater port south of Dakar, operations 2027"
   }
 ]
