@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "Update: Eisenkot Dec 6 deadline TODAY — minority government vote due; six Bennett defectors; Arab-party abstention the pivot"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "Update: Nvidia CEO 'I Do Not Recall' 138 times in House closed-door session — Chinese intelligence link; Nasdaq -2.4%"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "Trump nominates Michael Waltz (UN Ambassador) as new White House Press Secretary"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "UN SG deadlock Dec 6 — Guterres exits Dec 31; no successor; Security Council deadlocked; Economist: world order at stake"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "Update: US F-16 crashes into Strait of Hormuz — pilot rescued; Hormuz conflict at highest intensity"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "World",
-    "headline": "Christine Lagarde to lead World Economic Forum/Davos after ECB exit"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "France",
-    "headline": "Update: Lecornu prepares Article 49.3 for 2027 budget — Senate vote Dec 9; no-confidence risk; Le Pen polls 35%"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 25 days to Dec 31 — Lebanon requests extension; Italy staying post-mandate; no successor force agreed"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF standoff — joint committee formed Dec 4; Dec 15 unchanged; ABL to decide on Wednesday strikes"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "Real Estate",
-    "headline": "Beirut prime market 2026: transactions -25% vs 2025 through July; Achrafieh/Downtown resilient; luxury holds"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "bd-lead",
-    "headline": "BD lead: Heirs Falomo Towers Ikoyi Lagos — ELALAN appointed Dec 3; twin 10-storey mixed-use; Afriland+LSDPC"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "bd-lead",
-    "headline": "BD lead: Autograph Plus Victoria Island Lagos — BCL in core construction; 22-storey Cruxstone luxury tower"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: MoF Decision 1024/1 (Dec 1): VAT penalty settlement extended to Dec 30, 2026"
-  },
-  {
-    "date": "2026-12-06",
-    "theme": "direct-impact-nigeria",
-    "headline": "CBN Dec 2 circular: three-tier FX dealer framework; non-bank FX approvals expire Feb 28, 2027"
-  },
-  {
     "date": "2026-12-07",
     "theme": "World",
     "headline": "China space-based weapon test in orbit: Pentagon confirms October test, warns 'warfighting domain'"
@@ -538,5 +468,95 @@
     "date": "2026-12-13",
     "theme": "bd-lead",
     "headline": "BD lead: Bargny-Sendou port Senegal nearing completion — first independent deepwater port south of Dakar, operations 2027"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "G20 opens today in Miami — Trump meets Xi for 4th time this year; AI governance and energy supply chains agenda (Economist)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "Iran war reshaping global energy — solar and EV boom accelerates; long-term question if prices fall (NYT)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "ECB expected to raise interest rates Thursday Dec 17 — euro zone inflation 3.7%, almost twice target (Economist)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "Economist cover: Putin's war is wrecking Russia — failed Ukraine conquest wounds the aggressor"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "Trump expands political appointees across federal government — bypassing Senate confirmation (NYT)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "World",
+    "headline": "Update: Serbia explosives factory blast now NYT-confirmed — sabotage not ruled out, deaths confirmed, 1,600+ injured"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "France",
+    "headline": "Update: France state budget deadline 3 days (Thursday 17 December) — Lecornu 49.3 on PLFSS; bigger confrontation looming Jan 2027 (Economist)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Lebanon",
+    "headline": "Thousands protest in Tel Aviv against Eisenkot government — Netanyahu supporters clash with police; Economist: Netanyahu divided and diminished country (NYT, Economist)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 17 days to Dec 31 mandate end — Eisenkot first statement on south Lebanon awaited this week"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Africa",
+    "headline": "US data-centre power crisis (PJM grid) spotlights West Africa grid constraint — Lagos diesel-and-solar hybrid campus model confirmed (NYT)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "Real Estate",
+    "headline": "Data-centre campus model wave: purpose-built self-powered campuses premium asset class; first institutional exits in Lagos 24-36 months"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: Bank-MoF correction deadline TOMORROW Tuesday 15 December — resolution or enforcement at bank opening"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: VAT penalty settlement deadline 16 days (30 December 2026) — MoF Decision 1024/1"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: 1% capital-gains rate on real estate expires 17 days (31 December 2026)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria Revenue Service replaces FIRS 18 days (1 January 2027) — update QSS filing templates before year-end"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "bd-lead",
+    "headline": "BD lead: LUTH Idi-Araba Lagos hospital redevelopment — World Bank $400M, design 2027, procurement Q1 2027 (BusinessDay Nigeria)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "bd-lead",
+    "headline": "BD lead: Radisson Collection Abuja CBD 24-storey 280-key — $175M, construction Q1 2027, single-sourced (BusinessDay Nigeria)"
+  },
+  {
+    "date": "2026-12-14",
+    "theme": "bd-lead",
+    "headline": "BD lead: Dangote Petrochemical Fertiliser Plant Phase 2 Lekki — $600M expansion, EPC procurement active (BusinessDay Nigeria)"
   }
 ]
