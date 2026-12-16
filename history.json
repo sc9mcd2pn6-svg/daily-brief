@@ -1,70 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "Nvidia top lawyer Teter contradicts CEO Jensen Huang in Senate testimony on export controls — rift now on record; NDAA push"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "Update: Eisenkot confidence vote due this week — minority government; Lebanon ceasefire implications"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "NASA Roman Space Telescope confirmed for 2027 launch — dark energy, exoplanet wide-field survey"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "AOC launches progressive Senate challenge to Schumer — New York primary 2026"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "Houthis fire missile at Riyadh — Saudi Arabia intercepts; Strait of Hormuz escalation"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "World",
-    "headline": "Vietnam signs Trump Tower Hanoi deal — $1.5B, 100 floors, state approval"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "Africa",
-    "headline": "Nigeria: 50+ killed in coordinated gunmen raids on Bassa/Riyom LGAs — Fulani-Kambari reprisal cycle"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "bd-lead",
-    "headline": "BD lead: Sahara Power $12M Lagos Ajah/Ibeju-Lekki solar+battery IPP — Q1 2027 procurement active"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos Ilubirin mixed-use 1,500 units waterfront housing — public-private, procurement active"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "France",
-    "headline": "Update: France Senate solemn vote Dec 9 on 2027 budget — Lecornu Article 49.3 deadline Dec 17"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "Lebanon",
-    "headline": "Update: Jaber Geneva talks Dec 7; bank-MoF Dec 15 standoff 7 days; ABL joint committee"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 23 days to Dec 31 — no successor force; Italy/France post-mandate positions"
-  },
-  {
-    "date": "2026-12-08",
-    "theme": "direct-impact-nigeria",
-    "headline": "CBN market structure compliance deadline Dec 31 2026; NCC data localization Jan 1 2027"
-  },
-  {
     "date": "2026-12-09",
     "theme": "World",
     "headline": "AfD's Ulrich Siegmund elected Germany's first far-right state premier since WWII — Saxony-Anhalt second-round vote 44-25"
@@ -583,5 +518,75 @@
     "date": "2026-12-15",
     "theme": "bd-lead",
     "headline": "BD lead: Ghana 3 regional airports (Wa, Bolgatanga, Sunyani) — AIDC programme, procurement active Q4 2026"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "World",
+    "headline": "MBS invisible since October — Houthis hitting Riyadh; Saudi Arabia has no plan to beat them (Economist lead)"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "World",
+    "headline": "Warren Buffett dies at 96 on Dec 1 — will revealed today; all Berkshire to charity; Greg Abel continues as CEO"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "World",
+    "headline": "Trump signs preliminary trade deals with India and Vietnam at G20 margins — tariff reductions confirmed"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "World",
+    "headline": "Update: G20 Miami closes — Putin phantom haunts summit; Western alliance cracks on display (NYT lead)"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "World",
+    "headline": "Oracle bets house on OpenAI — $300B cloud contract, $25B new bonds; Economist: investors alarmed"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "France",
+    "headline": "Update: France Dec 17 D-Day — Lecornu 49.3 budget vote; David Lisnard surges in presidential polls"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos Port Complex ₦1.45T ($860M) federal modernization — security, fire and control system potential"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "bd-lead",
+    "headline": "Update: BD lead: Ilubirin waterfront Phase 1 nearing completion — Phase 2 procurement expected Q1 2027"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "Lebanon",
+    "headline": "Update: Hezbollah formally rejects Phase 2 disarmament — UNIFIL 15 days to Dec 31"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "Lebanon",
+    "headline": "Lebanon 2027 budget approved by cabinet — $6.9B, +14.2% spending, tabled in parliament"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Bank-MoF Dec 15 deadline passed — outcome unclear; ABL statement awaited this morning"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "direct-impact-lebanon",
+    "headline": "Lebanon 2027 budget bill tabled in parliament — $6.9B, +14.2%; watch for tax and customs measures"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminders: VAT penalty 14 days (Dec 30); 1% capital-gains rate 15 days (Dec 31)"
+  },
+  {
+    "date": "2026-12-16",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: CBN three-tier non-bank FX framework — existing cross-border approvals expire 28 Feb 2027"
   }
 ]
