@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "theme": "World",
-    "headline": "Fed confirms rate hike to just over 4% — two more planned 2027; Trump pushed back directly to governors"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "World",
-    "headline": "Supreme Court sceptical of third-country deportations — Gorsuch 'bare bones', Kavanaugh 'why not 72 hours?'"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "World",
-    "headline": "Economist: CIA gathering corporate intelligence for US businesses to compete with China — radical break with policy"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "World",
-    "headline": "Update: Eisenkot minority government — confidence vote by Dec 13; Bennett FM Lapid; Lebanon implications"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "World",
-    "headline": "Hamas reasserts Gaza control through shakedowns and threats — NYT 50-interview investigation"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "France",
-    "headline": "INSEE confirms France in recession — Q3 -0.2%; poverty 5.6M record; gas up 5.8%; Le Pen polls 31.8%"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "Africa",
-    "headline": "Nigeria Q3 2026 GDP 4.99% — fastest since 2021; full-year on track above 4%"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "bd-lead",
-    "headline": "BD lead: INFRAGORA/AFRIDATA $1B data centre Lagos Free Zone — Heads of Terms signed Dec 1; USTDA grant secured"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ghana Takoradi $137M ship repair facility — President Mahama groundbreaking Nov 11; MEP ahead H1 2027"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Dec 15 deadline 5 days — joint committee active; Wednesday strike possible"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "Lebanon",
-    "headline": "Cabinet green-lights Hezbollah disarmament Phase 2 — Shiite ministers walk out; army on standby"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 21 days to Dec 31 — Eisenkot formation may reset withdrawal terms"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Three Lebanese deadlines now 5/20/21 days away — Dec 15 bank MoF, Dec 30 penalty window, Dec 31 property tax"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "direct-impact-nigeria",
-    "headline": "Nigeria Revenue Service replaces FIRS Jan 1 2027 — Finance Minister signed enabling instruments Nov 30"
-  },
-  {
-    "date": "2026-12-10",
-    "theme": "direct-impact-nigeria",
-    "headline": "CBN FX: remittance aggregators Jan 1 2027 deadline to regularise arrangements with unlicensed MTOs"
-  },
-  {
     "date": "2026-12-11",
     "theme": "World",
     "headline": "Eisenkot sworn in as Israeli PM — Netanyahu ousted Dec 10; Bennett FM; Lebanon ceasefire and UNIFIL terms may reset"
@@ -573,5 +498,80 @@
     "date": "2026-12-17",
     "theme": "direct-impact-nigeria",
     "headline": "Nigeria: NRS replaces FIRS in 15 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "World",
+    "headline": "Congress overrides Trump's Epstein veto — House 415-5, Senate 98-1; biggest bipartisan rebuke of Trump's presidency"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "World",
+    "headline": "US population grows at slowest rate in history — 0.15% (July 2025–July 2026); first net emigration in a century; Census Bureau unprecedented"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "World",
+    "headline": "Ebola marching toward Kinshasa — 13,037 cases, 6,495 dead in DRC; Africa CDC says not under control"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "World",
+    "headline": "Tech stocks rally Dec 17 — Nvidia +12%, S&P 500 +3.2%, Nasdaq +4.1%; Lutnick testimony seen as clearing Huang; market reversal"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "World",
+    "headline": "Economist country of the year — year-end double issue; country to be announced"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "France",
+    "headline": "Update: France 2027 budget passes after 49.3 / no-confidence saga — Lecornu survives; Lisnard presidential surge continues"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Africa",
+    "headline": "Nigeria election shambles — INEC and state-level breakdowns; Economist: democratic credibility at stake"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "bd-lead",
+    "headline": "BD lead: 10 major road project bids Nigeria — multiple federal/state road packages, tender Q1 2027; CCTV and control-room scope"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "bd-lead",
+    "headline": "BD lead: BRIDGE federal fibre network groundbreaking Lagos — broadband backbone, control room integration scope"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Lebanon",
+    "headline": "Bank resolution law Finance Committee nearly done — L'Orient Today: draft close to completion"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 13 days to Dec 31 — no successor force; Israeli positions unchanged; Eisenkot silent on south"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: Bank-MoF — Annahar reports technical committee forming; first concrete step toward resolution"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 13 days (Dec 31) — ~5 effective Cadastre business days remain"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: VAT penalty settlement 12 days (Dec 30, Decision 1024/1)"
+  },
+  {
+    "date": "2026-12-18",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria NRS replaces FIRS in 14 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
   }
 ]
