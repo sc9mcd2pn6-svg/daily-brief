@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "Eisenkot sworn in as Israeli PM — Netanyahu ousted Dec 10; Bennett FM; Lebanon ceasefire and UNIFIL terms may reset"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "War in space: US-China space-based weapon risk confirmed — Air Force Secretary warns; Economist lead story"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "US inflation + S&P 500 falls nearly 3% Dec 10 — post-Fed rate hike sell-off; NYT confirmed"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "November 2026 hottest month ever recorded — 2°C above pre-industrial for entire month"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "US commander warns Iran: 'miscalculation' risk as CENTCOM posture shifts with Hormuz tension"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "World",
-    "headline": "Nvidia shifts to lease-only model for high-end GPUs — no outright purchases above $100K class"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "France",
-    "headline": "Lecornu triggers Article 49.3 Dec 8 on PLFSS (social security budget) — no-confidence vote; Dec 17 state budget deadline"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "Lebanon",
-    "headline": "Eisenkot as Israeli PM resets Lebanon ceasefire and UNIFIL withdrawal dynamics — 20 days to Dec 31"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Dec 15 deadline 4 days — joint committee; no extension announced"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos MediPark 140-bed hospital Ikeja — 7-storey, public-private, procurement Q1 2027"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "bd-lead",
-    "headline": "BD lead: JW Marriott Victoria Island Lagos 28-storey — $310M, Marriott/Landmark Group, 2028 completion"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "bd-lead",
-    "headline": "BD lead: Novotel Victoria Island Lagos 170-key — AccorInvest/$180M, planning stage, 2027 procurement"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "bd-lead",
-    "headline": "BD lead: Abuja City Walk $1.5B mixed-use — 4 towers Maitama district, MEP package approaching 2027"
-  },
-  {
-    "date": "2026-12-11",
-    "theme": "Real Estate",
-    "headline": "US existing home sales plunge to 2010 low — NAR Oct 2026; 10-yr mortgage 7.9%; buyer strike"
-  },
-  {
     "date": "2026-12-12",
     "theme": "World",
     "headline": "Milwaukee mosque shooting — 1 dead, targeted anti-Muslim hate attack, gunman killed by armed bystander"
@@ -232,7 +162,7 @@
   {
     "date": "2026-12-14",
     "theme": "Lebanon",
-    "headline": "Thousands protest in Tel Aviv against Eisenkot government — Netanyahu supporters clash with police; Economist: Netanyahu divided and diminished country (NYT, Economist)"
+    "headline": "Thousands protest in Tel Aviv against Eisenkot government — Netanyahu supporters clash with police"
   },
   {
     "date": "2026-12-14",
@@ -432,12 +362,12 @@
   {
     "date": "2026-12-17",
     "theme": "World",
-    "headline": "Nvidia scandal: Huang admits affairs with Chinese-linked women; Lutnick testifying TODAY before Senate Banking; NY AG opens board probe; Trump rules out Blackwell for China (NYT)"
+    "headline": "Nvidia scandal: Huang admits affairs with Chinese-linked women; Lutnick testifying before Senate Banking; NY AG opens board probe"
   },
   {
     "date": "2026-12-17",
     "theme": "World",
-    "headline": "Ukraine: Trump-Putin holiday ceasefires agreed — Dec 31–Jan 2 and Jan 6–8; 1,702 prisoner swap finalised; Kyiv's faith in talks evaporates (NYT)"
+    "headline": "Ukraine: Trump-Putin holiday ceasefires agreed — Dec 31–Jan 2 and Jan 6–8; 1,702 prisoner swap finalised"
   },
   {
     "date": "2026-12-17",
@@ -472,7 +402,7 @@
   {
     "date": "2026-12-17",
     "theme": "Lebanon",
-    "headline": "Update: UNIFIL 14 days to Dec 31 — Hezbollah rejection stands; Israeli positions reinforced in south; L'Orient Today reports overnight operations"
+    "headline": "Update: UNIFIL 14 days to Dec 31 — Hezbollah rejection stands; Israeli positions reinforced in south"
   },
   {
     "date": "2026-12-17",
@@ -573,5 +503,90 @@
     "date": "2026-12-18",
     "theme": "direct-impact-nigeria",
     "headline": "Nigeria NRS replaces FIRS in 14 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "World",
+    "headline": "Mangione sentenced to 35 years for killing UnitedHealthcare CEO Brian Thompson — federal trial still ahead"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "World",
+    "headline": "US measles outbreak: 9,200+ cases in 2026, 22 deaths — worst in a generation; Wisconsin epicentre"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "World",
+    "headline": "Economist Christmas lead: AI and world without work — utopia or crisis? Most Americans and the Pope say they want to keep working"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "World",
+    "headline": "Japan PM Takaichi approves ¥66.3 trillion military surge — targeting 3% of GDP by 2031; biggest buildup in modern history"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "World",
+    "headline": "Disney World paradox: Economist uses theme park to explain America's split economy — higher prices, lower attendance, record revenue"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "France",
+    "headline": "Storm Nils batters France — 1 dead, 850,000 homes without power; moving toward Mediterranean"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "France",
+    "headline": "France enacts law removing marital duty to have sex — centuries of court precedent reversed"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "bd-lead",
+    "headline": "BD lead: Heirs Falomo Towers Ikoyi Lagos ₦150bn — Afriland Properties + LSDPC + ELALAN Construction, started Dec 2026"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "bd-lead",
+    "headline": "BD lead: INFRAGORA Lagos Free Zone AI data centre — preliminary terms signed Nov 30 2026, feasibility stage"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Lebanon",
+    "headline": "Lebanon bank resolution law: parliamentary compromise 'leaves key issues unresolved' — L'Orient Today"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 12 days to Dec 31 — no breakthrough; Hezbollah rejection stands"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Lebanon",
+    "headline": "Lebanon 2027 budget Finance Committee reviewing — no broad new taxes in current draft beyond holding/offshore company hike"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "Real Estate",
+    "headline": "AI data-centre debt spiral — CoreWeave Exhibit A for excess; Lagos diesel-solar campus model cited as global template"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 12 days (Dec 31) — ~5-6 effective Cadastre business days remain"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "direct-impact-lebanon",
+    "headline": "NEW: Lebanon 2027 draft budget — fourfold tax increase on holding and offshore companies; Quasar SAL Offshore directly affected if enacted"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: VAT penalty settlement 11 days (Dec 30, Decision 1024/1)"
+  },
+  {
+    "date": "2026-12-19",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria NRS replaces FIRS in 13 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
   }
 ]
