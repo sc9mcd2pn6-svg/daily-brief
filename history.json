@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "theme": "World",
-    "headline": "Milwaukee mosque shooting — 1 dead, targeted anti-Muslim hate attack, gunman killed by armed bystander"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "World",
-    "headline": "Kyiv car bomb kills 4 Ukrainian soldiers — Economist: Putin's agents back at work, violent new phase"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "World",
-    "headline": "Senate passes stopgap to avert shutdown through March 19; S&P 500 and Dow post worst week in months"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "World",
-    "headline": "US escalates Cuba pressure — exile offer to Havana leadership, military threat"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "World",
-    "headline": "Eisenkot first moves: settler crackdown ordered in West Bank; US Democrats pivot on Israel"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "France",
-    "headline": "Update: France budget Dec 17 deadline 5 days — Lecornu 49.3 on PLFSS; state budget still unresolved"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ritz-Carlton Lagos — Marriott + Wheelbarrow Dec 9 agreement, Victoria Island twin towers"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "bd-lead",
-    "headline": "BD lead: Abidjan-Lagos Corridor $15.6B highway — construction 2026-2030, AfDB-backed"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Lebanon",
-    "headline": "Update: Bank-MoF Dec 15 deadline 3 days — no resolution; joint committee; potential strike risk"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 19 days to Dec 31 — Eisenkot may reset terms; Italy staying; no successor force"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Art",
-    "headline": "Guggenheim Abu Dhabi opens Dec 11 — Frank Gehry's final landmark, $1B+, 11,600 sqm gallery"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "Art",
-    "headline": "Princess Diana revenge dress $5.8M at auction — Santiago Museo de la Moda, record price"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Capital gains 1% rate on real estate expires Dec 31, 2026 — 19 days, no extension found"
-  },
-  {
-    "date": "2026-12-12",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: VAT penalty settlement Dec 30 (Decision 1024/1) — 18 days"
-  },
-  {
     "date": "2026-12-13",
     "theme": "World",
     "headline": "AI cyberattack on 25 US states' unemployment systems — Maryland emergency declared, DOJ investigating, began Dec 4"
@@ -588,5 +518,85 @@
     "date": "2026-12-19",
     "theme": "direct-impact-nigeria",
     "headline": "Nigeria NRS replaces FIRS in 13 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "World",
+    "headline": "Haiti: Bukele deploys 2,500 El Salvador troops — Economist Dec 19 lead calls it rare chance to rescue Haiti from gang rule"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "World",
+    "headline": "Economist Country of Year 2026: Hungary reportedly named winner — Hungarian press Dec 17; unconfirmed by Economist newsletter directly"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "World",
+    "headline": "Belgium PM De Wever resigned Dec 12 — budget deadlock (€3.9B cuts), caretaker government, coalition formation pending"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "World",
+    "headline": "Israel: Netanyahu protest campaign against Eisenkot escalates — water cannon deployed; Eisenkot holds firm on West Bank accountability and Oct 7 inquiry"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "World",
+    "headline": "EU-China hybrid car deal (October 2026): Brussels caps tariffs on Chinese hybrids; rare-earths concession linked — Economist Dec 19"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "France",
+    "headline": "France: 70,000 police and gendarmes deployed for Christmas and New Year period — heightened pre-holiday security presence"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL 11 days to Dec 31 — Hezbollah roadblocks Beirut and south; PM Salam firm on state weapons monopoly; Israeli strikes overnight"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "Lebanon",
+    "headline": "Lebanon bank resolution: Constitutional Council annuls Article 3 of September amendment — law back to Finance Committee for redraft"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "bd-lead",
+    "headline": "BD lead: National Hospital Abuja N540bn+ — CBC Global N103bn main wing (24 months) + N65bn cancer centre; MEP package tender imminent"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos Arena Lekki — opening now December 2027; systems commissioning window open mid-2027"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "bd-lead",
+    "headline": "BD lead: Radisson Yenagoa Bayelsa — completing December 2026; urgent verification needed on commissioning status"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 11 days (Dec 31) — ~4-5 effective Cadastre business days remain"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: Two tax deadlines converge Dec 30 — VAT penalty (Decision 1024/1) and salary-tax penalties (Decision 956/1); 10 days"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: Fourfold offshore/holding company tax still in Finance Committee — not yet enacted; monitor January vote"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria NRS replaces FIRS in 12 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
+  },
+  {
+    "date": "2026-12-20",
+    "theme": "direct-impact-nigeria",
+    "headline": "NEW: CBN Payments Market Structure circular — compliance by Dec 31, 2026; verify QSS Nigeria obligations"
   }
 ]
