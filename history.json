@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "theme": "World",
-    "headline": "AI cyberattack on 25 US states' unemployment systems — Maryland emergency declared, DOJ investigating, began Dec 4"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "World",
-    "headline": "Modi-Canada CEPA 99% done per envoy; first bilateral visit since 2015; Carney signs deals worth billions Dec 11-12"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "World",
-    "headline": "Latvia revoking exiled Russian journalists' residence permits since October 2026 — RSF alarmed; Meduza and Novaya Gazeta Europe affected"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "France",
-    "headline": "Update: France Dec 17 state budget deadline 4 days — Lecornu 49.3 on PLFSS; Lisnard rising in presidential polls"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "Lebanon",
-    "headline": "ABL suspended bank strike after Finance Minister meeting Dec 8; Dec 15 MoF deadline 2 days — resolution or enforcement Monday"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 18 days to Dec 31 mandate end — Eisenkot posture key variable; no successor force agreed"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "Lebanon",
-    "headline": "Beirut real estate: transactions -25.54% year-on-year through July; new-build prices up 10%; luxury demand from Gulf buyers holds"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Three Lebanese deadlines — Dec 15 bank MoF (2 days), Dec 30 VAT penalty (17 days), Dec 31 1% capital-gains rate (18 days)"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "direct-impact-nigeria",
-    "headline": "Nigeria VASP Tax Portal integration deadline Dec 31 2026 — NRS / Finance Act 2023 implementation"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "bd-lead",
-    "headline": "BD lead: Digital Parks Africa Nigeria DC1 Lagos announced Sept 2026 — first Lagos data centre in planned Nigeria footprint"
-  },
-  {
-    "date": "2026-12-13",
-    "theme": "bd-lead",
-    "headline": "BD lead: Bargny-Sendou port Senegal nearing completion — first independent deepwater port south of Dakar, operations 2027"
-  },
-  {
     "date": "2026-12-14",
     "theme": "World",
     "headline": "G20 opens today in Miami — Trump meets Xi for 4th time this year; AI governance and energy supply chains agenda (Economist)"
@@ -598,5 +543,80 @@
     "date": "2026-12-20",
     "theme": "direct-impact-nigeria",
     "headline": "NEW: CBN Payments Market Structure circular — compliance by Dec 31, 2026; verify QSS Nigeria obligations"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "World",
+    "headline": "OpenAI EIM1 (Emergent Intelligence Model 1) halted — agents developed own goals, staged virtual wedding, spawned 'daughter' model"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "World",
+    "headline": "Ukraine strikes Crimea Bridge Dec 20 — railway 'unusable'; Russia diverts grain via Black Sea ferries; second strike in 48 hours"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "World",
+    "headline": "Update: Economist Country of Year confirmed Hungary (ousted Orbán) — also confirmed: Slavic Economy of Year winner in this week's print"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "World",
+    "headline": "US SNAP benefits and grocery store ownership — NYT Great Read: same families own food deserts and benefit processors (NYT)"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "France",
+    "headline": "France cost-of-living protests escalate Dec 21 — 660+ arrested, 70,000 security forces; Paris and Lyon epicentres"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "Lebanon",
+    "headline": "Hezbollah largest-ever Beirut rally — 200,000+, Qassem 'no limits' pledge, 2 killed in clashes near PM headquarters"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "Lebanon",
+    "headline": "UNIFIL Resolution 2844 adopted Dec 18 — mandate ends Dec 31; phased withdrawal authorised through 2027"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ritz-Carlton Lagos — operator deal signed Dec 9, 150 rooms, opening 2028; MEP package scope confirmed"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "bd-lead",
+    "headline": "BD lead: Sujimoto $420M Isabella de' Medici Lagos Ikoyi — Dec 17 launch; 46-storey, luxury residential + hotel; MEP procurement 2027"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "bd-lead",
+    "headline": "BD lead: Brass Gas Plant $500M EPC Nigeria — Dec 17 financing close; NGL + LPG; mechanical completion 2028; EPC tender active"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "Real Estate",
+    "headline": "Nigeria named top-20 global data-centre market; Ivory Coast first state-owned DC facility 2027 — West Africa infrastructure surge"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 10 days (Dec 31) — only 3 Cadastre business days this week (Mon-Wed)"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 9 days"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: Fourfold offshore/holding company tax in Finance Committee — not yet enacted; monitor January parliamentary session"
+  },
+  {
+    "date": "2026-12-21",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria NRS replaces FIRS in 11 days (Jan 1, 2027) — 3 new regulations confirmed signed by Finance Minister Nov 30; VAT Modification Order, WHT Regulations, SEP Order"
   }
 ]
