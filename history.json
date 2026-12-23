@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "theme": "World",
-    "headline": "Trump–Xi G20 bilateral dinner in Miami — rare earths & Nvidia chips the crunch issue; oil for China pitched"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "World",
-    "headline": "Economist: The era of internet anonymity is over — AI unmasks anyone at $1.41/target at scale"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "World",
-    "headline": "Economist: AI may start building its successors in 2027 — recursive self-improvement divides NeurIPS researchers"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "World",
-    "headline": "US Supreme Court lets Ten Commandments laws stand (Texas, Louisiana) — no binding precedent set"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "World",
-    "headline": "Eisenkot launches Oct 7 state inquiry — scope from 2013; he himself may be called to testify"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "France",
-    "headline": "Update: Lecornu triggers 49.3 on 2027 budget revenue — left motions Dec 16, final vote Dec 17-18"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 16 days to Dec 31 — Israeli military reinforcing positions inside south Lebanon"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "Lebanon",
-    "headline": "Lebanon GDP -6.4% World Bank 2026; IMF program breakthrough still elusive at year-end"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Bank–MoF Dec 15 deadline = TODAY — resolution or enforcement at Lebanese bank opening this morning"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: VAT penalty settlement 15 days (30 December 2026); 1% capital-gains rate 16 days (31 December 2026)"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: NRS e-invoicing enforcement Jan 2027 for large taxpayers — QSS to confirm tier classification"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "bd-lead",
-    "headline": "BD lead: Dangote Lekki refinery expansion — $38.9M Kirloskar engineering contracts Nov 2026; MEP contact needed"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lee Group $1.8B Ogun State industrial park — 450ha, 29+ factories, construction launched Nov 2026"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "bd-lead",
-    "headline": "BD lead: Enugu International Hospital commissioned Nov 2026 — 300-bed quaternary facility; Phase 2 likely"
-  },
-  {
-    "date": "2026-12-15",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ghana 3 regional airports (Wa, Bolgatanga, Sunyani) — AIDC programme, procurement active Q4 2026"
-  },
-  {
     "date": "2026-12-16",
     "theme": "World",
     "headline": "MBS invisible since October — Houthis hitting Riyadh; Saudi Arabia has no plan to beat them (Economist lead)"
@@ -603,5 +528,100 @@
     "date": "2026-12-22",
     "theme": "direct-impact-nigeria",
     "headline": "Update: Nigeria NRS transition — 10 days (Jan 1, 2027); e-invoicing enforcement starts Jan 1 for large taxpayers"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "Trump sends Marines & Special Ops to Guantánamo — Cuba strikes actively planned; raid rehearsal imminent (NYT)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "Nvidia chips found in Iranian drones that attacked US forces — smuggled through SE Asia/China; Congress passes chip export bill (NYT)"
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Trump sells Red Cross HQ to his library for $25M vs $111M assessed value — no bidding process; Senate vows probe (NYT)",
+    "theme": "World"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "Eisenkot meets Trump at Mar-a-Lago; Netanyahu rallies protesters to topple new Israeli government (NYT)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "China consumer spending near standstill: retail +0.5%, car sales -22.9%, phones -30.7% in November (Economist)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "UK £298B defence investment plan: 2.7% GDP by 2027-28, 3.5% by 2035; Lords committee says UK 'seriously underprepared' (Economist)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "World",
+    "headline": "US flu at 'high' level nationally heading into Christmas; RSV rising in children; COVID low — CDC Week 49 (NYT)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "Real Estate",
+    "headline": "Economist stocking index: Christmas costs creeping up after years of deflation; California coastline retreat from super El Niño"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL phased withdrawal to end-2027 clarified (Res 2844); Hezbollah standoff Day 3; Salam holds firm"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "Lebanon",
+    "headline": "IMF welcomes Lebanon bank resolution amendments; L'Orient Today: implementation is now the test"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "France",
+    "headline": "Update: France Christmas security — 70,000 forces deployed; protests ease slightly ahead of holiday break"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 8 days (Dec 31); today is last safe Cadastre day before Christmas"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 7 days"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: Nigeria NRS VAT Modification Order, WHT Regulations, SEP Order — 9 days (Jan 1, 2027)"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN payment data localisation deadline Dec 31, 2026 — 8 days; FX non-bank approvals expire 28 Feb 2027"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "bd-lead",
+    "headline": "BD lead: Carter Bridge Lagos — CCECC Nigeria wins reconstruction, 36-month timeline, MEP scope 2027-2028"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "bd-lead",
+    "headline": "BD lead: IFC & NSIA oncology/diagnostics hospital partnership Nigeria — multi-site roll-out, feasibility stage 2026"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "bd-lead",
+    "headline": "BD lead: Huawei & Tetracore $400M 20MW AI data centre Nigeria — signed 2026; construction 2027-2028; Tier-1 fire/security target"
+  },
+  {
+    "date": "2026-12-23",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ghana Tamale Airport modernisation — UKEF £43.8M loan, QG Construction UK; new international terminal"
   }
 ]
