@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "theme": "World",
-    "headline": "MBS invisible since October — Houthis hitting Riyadh; Saudi Arabia has no plan to beat them (Economist lead)"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "World",
-    "headline": "Warren Buffett dies at 96 on Dec 1 — will revealed today; all Berkshire to charity; Greg Abel continues as CEO"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "World",
-    "headline": "Trump signs preliminary trade deals with India and Vietnam at G20 margins — tariff reductions confirmed"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "World",
-    "headline": "Update: G20 Miami closes — Putin phantom haunts summit; Western alliance cracks on display (NYT lead)"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "World",
-    "headline": "Oracle bets house on OpenAI — $300B cloud contract, $25B new bonds; Economist: investors alarmed"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "France",
-    "headline": "Update: France Dec 17 D-Day — Lecornu 49.3 budget vote; David Lisnard surges in presidential polls"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos Port Complex ₦1.45T ($860M) federal modernization — security, fire and control system potential"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "bd-lead",
-    "headline": "Update: BD lead: Ilubirin waterfront Phase 1 nearing completion — Phase 2 procurement expected Q1 2027"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "Lebanon",
-    "headline": "Update: Hezbollah formally rejects Phase 2 disarmament — UNIFIL 15 days to Dec 31"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "Lebanon",
-    "headline": "Lebanon 2027 budget approved by cabinet — $6.9B, +14.2% spending, tabled in parliament"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "direct-impact-lebanon",
-    "headline": "Update: Bank-MoF Dec 15 deadline passed — outcome unclear; ABL statement awaited this morning"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "direct-impact-lebanon",
-    "headline": "Lebanon 2027 budget bill tabled in parliament — $6.9B, +14.2%; watch for tax and customs measures"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminders: VAT penalty 14 days (Dec 30); 1% capital-gains rate 15 days (Dec 31)"
-  },
-  {
-    "date": "2026-12-16",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: CBN three-tier non-bank FX framework — existing cross-border approvals expire 28 Feb 2027"
-  },
-  {
     "date": "2026-12-17",
     "theme": "World",
     "headline": "Nvidia scandal: Huang admits affairs with Chinese-linked women; Lutnick testifying before Senate Banking; NY AG opens board probe"
@@ -623,5 +553,85 @@
     "date": "2026-12-23",
     "theme": "bd-lead",
     "headline": "BD lead: Ghana Tamale Airport modernisation — UKEF £43.8M loan, QG Construction UK; new international terminal"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Clint Eastwood dies at 96 — Hollywood legend, director of 40+ films; NYT and Economist both lead tributes (NYT ✓, Economist ✓)"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Christmas ceasefire in Ukraine takes effect; Russia bombed Kyiv with missiles hours before the 48-hr pause (Dec 24–26)"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Iran oil exports near-zero from US naval blockade; CIA says Tehran income exhausted by December; Iran vows to challenge"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Trump signs $1.4T farm bill at Mar-a-Lago; US-China trade truce extended 6 months to July 10, 2027"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "NYT investigation: Trump converts Venezuela into oil-deal springboard; Delcy Rodriguez de facto ruler (NYT ✓)"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Economist CEO of Year 2026 named — 'big name in business for decades', surprise winner (Economist ✓)"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "World",
+    "headline": "Emirati royal-linked fund divests $500M stake in Trump's World Liberty Financial crypto firm; donated to US charity trust"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "bd-lead",
+    "headline": "BD lead: JW Marriott Victoria Island Lagos — 28-storey twin tower, 245-unit, 5-star hotel; MEP procurement stage approaching"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "bd-lead",
+    "headline": "BD lead: Nigeria Floating LNG $2.5B — FID taken Dec 23; offshore Delta State; mechanical completion 2029"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Africa",
+    "headline": "Kenya declares Ebola outbreak over after 42 days with no new cases"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Lebanon",
+    "headline": "Update: Hezbollah standoff Day 4 — Economist leads with 'Hizbullah is challenging Lebanon's government'; UNIFIL leaving 'will be missed'"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "Lebanon",
+    "headline": "Lebanon bank resolution: L'Orient Today asks 'Who will take charge after the ruling?' — post-Constitutional Council vacuum"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 7 days (Dec 31); Christmas Eve today, next window Dec 29–31"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 6 days; only Dec 29–30 post-Christmas"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: Nigeria NRS VAT Modification Order, WHT Regulations, SEP Order — 8 days (Jan 1, 2027)"
+  },
+  {
+    "date": "2026-12-24",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN data localisation & market structure compliance Dec 31 — 7 days; last effective Lagos working day today (Christmas Eve)"
   }
 ]
