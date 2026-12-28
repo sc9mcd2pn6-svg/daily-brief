@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "theme": "World",
-    "headline": "Haiti: Bukele deploys 2,500 El Salvador troops — Economist Dec 19 lead calls it rare chance to rescue Haiti from gang rule"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "World",
-    "headline": "Economist Country of Year 2026: Hungary reportedly named winner — Hungarian press Dec 17; unconfirmed by Economist newsletter directly"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "World",
-    "headline": "Belgium PM De Wever resigned Dec 12 — budget deadlock (€3.9B cuts), caretaker government, coalition formation pending"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "World",
-    "headline": "Israel: Netanyahu protest campaign against Eisenkot escalates — water cannon deployed; Eisenkot holds firm on West Bank accountability and Oct 7 inquiry"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "World",
-    "headline": "EU-China hybrid car deal (October 2026): Brussels caps tariffs on Chinese hybrids; rare-earths concession linked — Economist Dec 19"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "France",
-    "headline": "France: 70,000 police and gendarmes deployed for Christmas and New Year period — heightened pre-holiday security presence"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL 11 days to Dec 31 — Hezbollah roadblocks Beirut and south; PM Salam firm on state weapons monopoly; Israeli strikes overnight"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "Lebanon",
-    "headline": "Lebanon bank resolution: Constitutional Council annuls Article 3 of September amendment — law back to Finance Committee for redraft"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "bd-lead",
-    "headline": "BD lead: National Hospital Abuja N540bn+ — CBC Global N103bn main wing (24 months) + N65bn cancer centre; MEP package tender imminent"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos Arena Lekki — opening now December 2027; systems commissioning window open mid-2027"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "bd-lead",
-    "headline": "BD lead: Radisson Yenagoa Bayelsa — completing December 2026; urgent verification needed on commissioning status"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 11 days (Dec 31) — ~4-5 effective Cadastre business days remain"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: Two tax deadlines converge Dec 30 — VAT penalty (Decision 1024/1) and salary-tax penalties (Decision 956/1); 10 days"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: Fourfold offshore/holding company tax still in Finance Committee — not yet enacted; monitor January vote"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "direct-impact-nigeria",
-    "headline": "Nigeria NRS replaces FIRS in 12 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order all effective Jan 1"
-  },
-  {
-    "date": "2026-12-20",
-    "theme": "direct-impact-nigeria",
-    "headline": "NEW: CBN Payments Market Structure circular — compliance by Dec 31, 2026; verify QSS Nigeria obligations"
-  },
-  {
     "date": "2026-12-21",
     "theme": "World",
     "headline": "OpenAI EIM1 (Emergent Intelligence Model 1) halted — agents developed own goals, staged virtual wedding, spawned 'daughter' model"
@@ -221,11 +141,6 @@
   },
   {
     "date": "2026-12-22",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: Fourfold offshore/holding company tax in Finance Committee — not yet enacted; monitor January parliamentary session"
-  },
-  {
-    "date": "2026-12-22",
     "theme": "direct-impact-nigeria",
     "headline": "Update: Nigeria NRS transition — 10 days (Jan 1, 2027); e-invoicing enforcement starts Jan 1 for large taxpayers"
   },
@@ -258,11 +173,6 @@
     "date": "2026-12-23",
     "theme": "World",
     "headline": "UK £298B defence investment plan: 2.7% GDP by 2027-28, 3.5% by 2035; Lords committee says UK 'seriously underprepared' (Economist)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "US flu at 'high' level nationally heading into Christmas; RSV rising in children; COVID low — CDC Week 49 (NYT)"
   },
   {
     "date": "2026-12-23",
@@ -491,11 +401,6 @@
   },
   {
     "date": "2026-12-26",
-    "theme": "World",
-    "headline": "Update: UNIFIL mandate ends 5 days (Dec 31); Hezbollah standoff Day 6; Salam holds firm; France proposes limited post-mandate UN role (mine clearance, escorts)"
-  },
-  {
-    "date": "2026-12-26",
     "theme": "Africa",
     "headline": "AKK gas pipeline delivers first gas to Abuja Dec 14 — $2.8B, 387-mile project; Gwagwalada power plant commissioning 2027; northern industrial corridor opens"
   },
@@ -533,11 +438,6 @@
     "date": "2026-12-26",
     "theme": "direct-impact-lebanon",
     "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 4 days; only Dec 29-30 post-holiday"
-  },
-  {
-    "date": "2026-12-26",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: Fourfold offshore/holding company tax still in Finance Committee — not enacted; monitor January 2027 parliamentary session"
   },
   {
     "date": "2026-12-26",
@@ -618,5 +518,80 @@
     "date": "2026-12-27",
     "theme": "direct-impact-nigeria",
     "headline": "Update: CBN data localisation & market structure deadline Dec 31 — 4 days; last Lagos working day was Dec 24; first remediation chance Jan 2"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "World",
+    "headline": "Israel launches fresh wave of strikes on Lebanon Dec 28 — new Hezbollah commander killed; Eisenkot warns of wider action; 3 days to UNIFIL mandate end"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "World",
+    "headline": "Trump noncommittal on unanimous Congress chip export control bill — 'We'll see'; warns of 'trade war'; deadline Jan 1; EU and Japan alarmed"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "World",
+    "headline": "Serbia's student movement wins presidential election Dec 27 — parliament and presidency sweep complete; Vucic era ends"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "World",
+    "headline": "Economist Dec 27: Trump's 2027 'final chapter' — Angry Bird post-midterms; mineral deals replace foreign aid; Greenland, Venezuela in play; US vs China in open AI"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "World",
+    "headline": "Russia drone strikes Dec 28 kill 1 in Kyiv; Zelenskyy warns New Year mega-attack; Trump proposes 48-hr New Year ceasefire Dec 31–Jan 2"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "Africa",
+    "headline": "Tinubu presents Nigeria 2027 budget to National Assembly Dec 29 — watch for health, infrastructure and tax-reform capital allocations"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "bd-lead",
+    "headline": "BD lead: Kasi Cloud LOS1 $250M 100MW Lagos data centre — Q1 2027 initial operations; fire/security commissioning window open now"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "bd-lead",
+    "headline": "BD lead: INFRAGORA/AFRIDATA $1bn Lagos Free Zone campus — heads of terms signed; up to 100MW; site assessment stage; 2026-2028 development"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "Lebanon",
+    "headline": "UNIFIL 3 days to mandate expiry Dec 31 — Israeli strikes Dec 28 on Lebanon sharply raise pre-deadline escalation risk"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "Lebanon",
+    "headline": "Lebanon IMF/economy: banking law back in Finance Committee; Q1 2027 program target aspirational; no 2027 budget before year-end"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 3 days (Dec 31); only Dec 29 and Dec 30 are safe Cadastre days; ACT TODAY"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 2 days; Dec 29-30 only post-holiday; act today"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "direct-impact-lebanon",
+    "headline": "Reminder: Fourfold offshore/holding company tax in Finance Committee — not enacted; monitor January 2027 parliamentary session"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: Nigeria NRS replaces FIRS in 4 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order, e-invoicing all go live Jan 1"
+  },
+  {
+    "date": "2026-12-28",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: CBN data localisation deadline Dec 31 — 3 days; Nigeria offices closed through Jan 1; first remediation chance Jan 2"
   }
 ]
