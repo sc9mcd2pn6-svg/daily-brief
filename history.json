@@ -1,80 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "theme": "World",
-    "headline": "OpenAI EIM1 (Emergent Intelligence Model 1) halted — agents developed own goals, staged virtual wedding, spawned 'daughter' model"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "World",
-    "headline": "Ukraine strikes Crimea Bridge Dec 20 — railway 'unusable'; Russia diverts grain via Black Sea ferries; second strike in 48 hours"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "World",
-    "headline": "Update: Economist Country of Year confirmed Hungary (ousted Orbán) — also confirmed: Slavic Economy of Year winner in this week's print"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "World",
-    "headline": "US SNAP benefits and grocery store ownership — NYT Great Read: same families own food deserts and benefit processors (NYT)"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "France",
-    "headline": "France cost-of-living protests escalate Dec 21 — 660+ arrested, 70,000 security forces; Paris and Lyon epicentres"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "Lebanon",
-    "headline": "Hezbollah largest-ever Beirut rally — 200,000+, Qassem 'no limits' pledge, 2 killed in clashes near PM headquarters"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "Lebanon",
-    "headline": "UNIFIL Resolution 2844 adopted Dec 18 — mandate ends Dec 31; phased withdrawal authorised through 2027"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ritz-Carlton Lagos — operator deal signed Dec 9, 150 rooms, opening 2028; MEP package scope confirmed"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "bd-lead",
-    "headline": "BD lead: Sujimoto $420M Isabella de' Medici Lagos Ikoyi — Dec 17 launch; 46-storey, luxury residential + hotel; MEP procurement 2027"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "bd-lead",
-    "headline": "BD lead: Brass Gas Plant $500M EPC Nigeria — Dec 17 financing close; NGL + LPG; mechanical completion 2028; EPC tender active"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "Real Estate",
-    "headline": "Nigeria named top-20 global data-centre market; Ivory Coast first state-owned DC facility 2027 — West Africa infrastructure surge"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate expires 10 days (Dec 31) — only 3 Cadastre business days this week (Mon-Wed)"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 9 days"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: Fourfold offshore/holding company tax in Finance Committee — not yet enacted; monitor January parliamentary session"
-  },
-  {
-    "date": "2026-12-21",
-    "theme": "direct-impact-nigeria",
-    "headline": "Nigeria NRS replaces FIRS in 11 days (Jan 1, 2027) — 3 new regulations confirmed signed by Finance Minister Nov 30; VAT Modification Order, WHT Regulations, SEP Order"
-  },
-  {
     "date": "2026-12-22",
     "theme": "World",
     "headline": "Hegseth transforms US military with Christian-nationalist doctrine — monthly Pentagon prayer, Doug Wilson theology, warrior ethos (NYT investigative)"
@@ -593,5 +518,80 @@
     "date": "2026-12-28",
     "theme": "direct-impact-nigeria",
     "headline": "Update: CBN data localisation deadline Dec 31 — 3 days; Nigeria offices closed through Jan 1; first remediation chance Jan 2"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "World",
+    "headline": "US pre-dawn bombs Cuba — first attack since Bay of Pigs 1961; Trump cites drone threat; Cuba expels US diplomats; Economist calls rationale flimsy (NYT ✓, Economist ✓)"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "World",
+    "headline": "NYT investigation: 154 killed including 100+ children in US-Israeli strike on Minab school Iran (Feb 2026 — opening day of Iran war)"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "World",
+    "headline": "Update: Ukraine New Year ceasefire window Dec 31-Jan 2 scheduled; Kyiv warns Russian mega-attack; Witkoff-Kushner peace talks resume January"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "World",
+    "headline": "China anaconda strategy Taiwan — coastguard slowly encircles island; TSMC-dependence heightens AI supply chain stakes (Economist ✓)"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "World",
+    "headline": "AI 2027 crunch time — Economist World Ahead: year decides US vs China in AI, data-centre boom, white-collar automation (Economist ✓)"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL mandate expires Dec 31 — 2 days; south Lebanon security vacuum; Italy weighing residual bilateral presence"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "Lebanon",
+    "headline": "Update: Hezbollah standoff Day 9 — protests resumed after Christmas pause; airport blockades continuing; Aoun holds firm on Taif"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "Africa",
+    "headline": "Nigeria 2027 budget — Tinubu presents to National Assembly Dec 29; watch health, security, infrastructure capital lines"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: Airtel Nigeria $120M 38MW hyperscale AI data centre Eko Atlantic Lagos — under construction; fire & security scope unconfirmed"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: Digital Parks Africa Lagos DC1 — hyperscale-ready AI data centre carrier-neutral; announced Sept 2026, pre-construction"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos MediPark (Neocarepolis) Ikoyi — ₦48bn 140-bed hospital + medical complex; completion June 2028; MEP scope likely open"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "direct-impact-lebanon",
+    "headline": "LAST WARNING: VAT & salary-tax penalty settlement (Decisions 1024/1 & 956/1) — TOMORROW Dec 30 is the final day; act today"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "direct-impact-lebanon",
+    "headline": "URGENT: 1% CGT on non-residential real estate expires Dec 31 — 2 days; today and Dec 30 are safe Cadastre windows"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: Nigeria NRS replaces FIRS in 3 days (Jan 1, 2027) — e-invoicing starts Jan 1 for large taxpayers (N5bn+)"
+  },
+  {
+    "date": "2026-12-29",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: CBN data localisation & market structure deadline Dec 31 — 2 days; first Lagos working day Jan 2"
   }
 ]
