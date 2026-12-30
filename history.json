@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "Hegseth transforms US military with Christian-nationalist doctrine — monthly Pentagon prayer, Doug Wilson theology, warrior ethos (NYT investigative)"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "Young conservatives jeer Vance at TPUSA AmericaFest — 'Never Vance' chants, McEntee rival, 2028 succession opens (NYT)"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "China reports first MERS cases since 2015 — 3 cases, 1 death, Urumqi Xinjiang; Taiwan Level 1 advisory; WHO monitoring"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "Gaza: hawkish new defense minister sets 90-day clock to disarm Hamas before unilateral action (NYT)"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "GLP-1 slimming drugs to reshape retail and food behavior in 2027 — in-person shopping revival forecast (Economist)"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "World",
-    "headline": "Bond markets to test free-spending governments in 2027; private credit defaults threatening sequel (Economist)"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "Lebanon",
-    "headline": "Update: Hezbollah standoff Day 2 — PM Salam to address UN, Aoun challenges Qassem publicly; $6M/day economic cost continues"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "Lebanon",
-    "headline": "Update: Israeli forces enter homes in Deir Mimas, south Lebanon; 9 days to UNIFIL mandate end Dec 31"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "bd-lead",
-    "headline": "BD lead: Abidjan-Lagos Corridor Highway — Africa50 $50M commitment Nov 2026; 1,028km 7-country route, construction 2026-2030"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "bd-lead",
-    "headline": "BD lead: Novotel Victoria Island Lagos — competing Dec 2026/Q1 2027 completion reports; Sami to verify commissioning status urgently"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "bd-lead",
-    "headline": "BD lead: EBID €80M 150-bed hospital Ferké CI — ECOWAS Investment Bank approval July 2026; pre-design stage"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 9 days (Dec 31); today and tomorrow are last Cadastre days this week"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 8 days"
-  },
-  {
-    "date": "2026-12-22",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: Nigeria NRS transition — 10 days (Jan 1, 2027); e-invoicing enforcement starts Jan 1 for large taxpayers"
-  },
-  {
     "date": "2026-12-23",
     "theme": "World",
     "headline": "Trump sends Marines & Special Ops to Guantánamo — Cuba strikes actively planned; raid rehearsal imminent (NYT)"
@@ -593,5 +523,70 @@
     "date": "2026-12-29",
     "theme": "direct-impact-nigeria",
     "headline": "Update: CBN data localisation & market structure deadline Dec 31 — 2 days; first Lagos working day Jan 2"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "World",
+    "headline": "World leaders condemn Cuba strike at UN Security Council — UK, Australia refuse to validate without evidence; Waltz: 'Houthis of the Caribbean'; Rubio talks Castro's grandson (NYT ✓)"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "World",
+    "headline": "Russia grey-zone attacks escalate: Finland president calls Dec 23 missile 'highly likely Russian'; US intel blames Kremlin for Serbia munitions blast (16 dead, 1,700 injured); Economist warns 2027 will be worse (Economist ✓)"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "World",
+    "headline": "AI CEOs summoned to Capitol Hill: Altman, Musk, Zuckerberg, Amodei to testify before new Democratic-led Congress on AI safety (NYT ✓)"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "World",
+    "headline": "Colombia Petro sex-for-contracts scandal: Supreme Court probe opened; 48+ women named; country consumed by scandal (NYT ✓)"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "World",
+    "headline": "Trump to sign chip Export Controls Modernization Act; warns of 'trade war, and worse'; passed 331-0 by Congress"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL mandate expires TOMORROW Dec 31 — south Lebanon security vacuum from Jan 1; no successor force agreed; Italy weighing bilateral residual presence"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Lebanon",
+    "headline": "Update: Hezbollah airport blockade suspended Dec 27 after Israeli strike on commander; army clears roads; protests expected to resume; Salam holds firm"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "Lebanon",
+    "headline": "Lebanon GDP -6.4% confirmed by PM Salam; 2027 budget prioritises salaries/health/social; IMF program aspirational Q1 2027"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "bd-lead",
+    "headline": "BD lead: Federal Teaching Hospital Cancer Centre Nigeria — open tender 2026-2027; fire & security scope; L2B tracker"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "bd-lead",
+    "headline": "BD lead: Lagos University Teaching Hospital (LUTH) upgrade — open tender 2026 onward; MEP scope active; L2B tracker"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "direct-impact-lebanon",
+    "headline": "TODAY DEC 30 IS THE FINAL DAY: VAT & salary-tax penalty settlement (Decisions 1024/1 & 956/1) — no extension; act before MoF close today"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "direct-impact-lebanon",
+    "headline": "TODAY is last safe Cadastre day before 1% CGT on non-residential real estate expires Dec 31; Dec 31 is high-risk fallback only"
+  },
+  {
+    "date": "2026-12-30",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria e-invoicing phase 2 (medium businesses ₦1-5bn) enforcement from Q1 2027; CBN data localisation deadline TOMORROW Dec 31 — 1 day"
   }
 ]
