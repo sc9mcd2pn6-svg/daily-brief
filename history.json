@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "Trump sends Marines & Special Ops to Guantánamo — Cuba strikes actively planned; raid rehearsal imminent (NYT)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "Nvidia chips found in Iranian drones that attacked US forces — smuggled through SE Asia/China; Congress passes chip export bill (NYT)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "Trump sells Red Cross HQ to his library for $25M vs $111M assessed value — no bidding process; Senate vows probe (NYT)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "Eisenkot meets Trump at Mar-a-Lago; Netanyahu rallies protesters to topple new Israeli government (NYT)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "China consumer spending near standstill: retail +0.5%, car sales -22.9%, phones -30.7% in November (Economist)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "World",
-    "headline": "UK £298B defence investment plan: 2.7% GDP by 2027-28, 3.5% by 2035; Lords committee says UK 'seriously underprepared' (Economist)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "Real Estate",
-    "headline": "Economist stocking index: Christmas costs creeping up after years of deflation; California coastline retreat from super El Niño"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "Lebanon",
-    "headline": "Update: UNIFIL phased withdrawal to end-2027 clarified (Res 2844); Hezbollah standoff Day 3; Salam holds firm"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "Lebanon",
-    "headline": "IMF welcomes Lebanon bank resolution amendments; L'Orient Today: implementation is now the test"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "France",
-    "headline": "Update: France Christmas security — 70,000 forces deployed; protests ease slightly ahead of holiday break"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 8 days (Dec 31); today is last safe Cadastre day before Christmas"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 7 days"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: Nigeria NRS VAT Modification Order, WHT Regulations, SEP Order — 9 days (Jan 1, 2027)"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "direct-impact-nigeria",
-    "headline": "CBN payment data localisation deadline Dec 31, 2026 — 8 days; FX non-bank approvals expire 28 Feb 2027"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: Carter Bridge Lagos — CCECC Nigeria wins reconstruction, 36-month timeline, MEP scope 2027-2028"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: IFC & NSIA oncology/diagnostics hospital partnership Nigeria — multi-site roll-out, feasibility stage 2026"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: Huawei & Tetracore $400M 20MW AI data centre Nigeria — signed 2026; construction 2027-2028; Tier-1 fire/security target"
-  },
-  {
-    "date": "2026-12-23",
-    "theme": "bd-lead",
-    "headline": "BD lead: Ghana Tamale Airport modernisation — UKEF £43.8M loan, QG Construction UK; new international terminal"
-  },
-  {
     "date": "2026-12-24",
     "theme": "World",
     "headline": "Clint Eastwood dies at 96 — Hollywood legend, director of 40+ films; NYT and Economist both lead tributes (NYT ✓, Economist ✓)"
@@ -588,5 +498,90 @@
     "date": "2026-12-30",
     "theme": "direct-impact-nigeria",
     "headline": "Nigeria e-invoicing phase 2 (medium businesses ₦1-5bn) enforcement from Q1 2027; CBN data localisation deadline TOMORROW Dec 31 — 1 day"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "China used WilmerHale lawyer Tingting Liu to target US diplomats via sex — Jensen Huang affair was intelligence gateway; US ambassador bans China relationships (NYT ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "Economist: US profits 'unsustainably hot' — 2027 stock market crash plausible as chip war bites; S&P up 8% in 2026 (Economist ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "Economist cover: 'AI Chernobyl looks horrifyingly plausible' — governments dangerously unprepared; Economist Dec 30 (Economist ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "Update: Ukraine New Year ceasefire begins 2101 GMT Dec 31 — 1,400 POW swap; preceded by massive power strikes across 9 Ukrainian regions"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "Update: Trump's Cuba gambit stalls — Economist calls reckless gamble; no compliant successor; UN unanimous condemnation; US vetoes resolution"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "World",
+    "headline": "Snapchat pays $350M to 40+ US states for teen addiction; bans beauty filters under-18; daily time limits mandated (NYT ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "Lebanon",
+    "headline": "UNIFIL mandate expires today Dec 31 after 48 years — phased withdrawal begins; south Lebanon security vacuum; Hezbollah refuses disarmament"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "Lebanon",
+    "headline": "Lebanon IMF program aspirational Q1 2027; banking law stalled; no 2027 budget; GDP -6.4 to -7.2% 2026"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "France",
+    "headline": "Marine Le Pen 34-36% first round, wins all runoffs — 2027 presidential election April 18/May 2; eligibility appeal key wild card (NYT ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "Real Estate",
+    "headline": "AI data-centre real-estate boom fuels 2027 markets but crash risk clouds outlook (Economist ✓)"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "Africa",
+    "headline": "Nigeria 2027 budget tabled Dec 29 — watch health, infrastructure, capital allocations for public-sector tender pipeline"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "bd-lead",
+    "headline": "BD lead: OADC/WIOCC $240M 24MW Lekki Lagos data centre — MEP procurement expected Q1 2027; fire, security & BMS primary target"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "bd-lead",
+    "headline": "BD lead: Niger State Minna teaching hospital + Abuja hospital PPP concession — construction active; MEP scope 2027"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "direct-impact-lebanon",
+    "headline": "FINAL DAY: 1% CGT on non-residential real estate expires TONIGHT Dec 31 — 15% rate from Jan 1, 2027; execute Cadastre registration before midnight"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "direct-impact-lebanon",
+    "headline": "VAT & salary-tax penalty settlement deadlines (Decisions 1024/1 & 956/1) expired Dec 30 — standard monthly penalties resume Jan 1; confirm with Joelle"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "direct-impact-nigeria",
+    "headline": "Nigeria 2027 tax orders effective TOMORROW Jan 1: VAT Modification Order (946 items), WHT ₦8M threshold, SEP Order for digital firms"
+  },
+  {
+    "date": "2026-12-31",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN payment data localisation full compliance required from TOMORROW Jan 1, 2027 — no extension; only 18% of institutions ready"
   }
 ]
