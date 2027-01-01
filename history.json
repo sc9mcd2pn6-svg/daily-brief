@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Clint Eastwood dies at 96 — Hollywood legend, director of 40+ films; NYT and Economist both lead tributes (NYT ✓, Economist ✓)"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Christmas ceasefire in Ukraine takes effect; Russia bombed Kyiv with missiles hours before the 48-hr pause (Dec 24–26)"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Iran oil exports near-zero from US naval blockade; CIA says Tehran income exhausted by December; Iran vows to challenge"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Trump signs $1.4T farm bill at Mar-a-Lago; US-China trade truce extended 6 months to July 10, 2027"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "NYT investigation: Trump converts Venezuela into oil-deal springboard; Delcy Rodriguez de facto ruler (NYT ✓)"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Economist CEO of Year 2026 named — 'big name in business for decades', surprise winner (Economist ✓)"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "World",
-    "headline": "Emirati royal-linked fund divests $500M stake in Trump's World Liberty Financial crypto firm; donated to US charity trust"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "bd-lead",
-    "headline": "BD lead: JW Marriott Victoria Island Lagos — 28-storey twin tower, 245-unit, 5-star hotel; MEP procurement stage approaching"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "bd-lead",
-    "headline": "BD lead: Nigeria Floating LNG $2.5B — FID taken Dec 23; offshore Delta State; mechanical completion 2029"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "Africa",
-    "headline": "Kenya declares Ebola outbreak over after 42 days with no new cases"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "Lebanon",
-    "headline": "Update: Hezbollah standoff Day 4 — Economist leads with 'Hizbullah is challenging Lebanon's government'; UNIFIL leaving 'will be missed'"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "Lebanon",
-    "headline": "Lebanon bank resolution: L'Orient Today asks 'Who will take charge after the ruling?' — post-Constitutional Council vacuum"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 7 days (Dec 31); Christmas Eve today, next window Dec 29–31"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 6 days; only Dec 29–30 post-Christmas"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: Nigeria NRS VAT Modification Order, WHT Regulations, SEP Order — 8 days (Jan 1, 2027)"
-  },
-  {
-    "date": "2026-12-24",
-    "theme": "direct-impact-nigeria",
-    "headline": "CBN data localisation & market structure compliance Dec 31 — 7 days; last effective Lagos working day today (Christmas Eve)"
-  },
-  {
     "date": "2026-12-25",
     "theme": "World",
     "headline": "Iraq PM Ali al-Zaidi: Economist leader to watch in 2027; gaining from US-Iran war; 77% satisfaction; Iran trying to undercut him (Economist ✓)"
@@ -583,5 +503,85 @@
     "date": "2026-12-31",
     "theme": "direct-impact-nigeria",
     "headline": "CBN payment data localisation full compliance required from TOMORROW Jan 1, 2027 — no extension; only 18% of institutions ready"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "Iran vows aggressive retaliation if US strikes resume — 'ready for war'; Trump weighing new major military strikes; Hormuz at highest intensity since summer; oil soared Dec 31 (NYT ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "OpenAI claims Millennium Prize problems solved via 'tensor geometry' — AI may have crossed from pattern-matching to genuine discovery (NYT ✓, Quanta)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "California atmospheric rivers — Rose Parade postponed first time in 138 years; trillions of gallons; mass evacuations (NYT ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "Himalayan avalanche kills 34+; dozens feared trapped in remote village (NYT ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "Trump moves to raise tariffs on Canadian cars and auto parts (NYT ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "World",
+    "headline": "S&P 500 closes 2026 at 7,265 — weakest annual gain since 2022; Dow 49,520; both down 0.9% on Dec 31 Iran fears; oil soared (AP, Economist ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "Lebanon",
+    "headline": "Update: UNIFIL mandate expired midnight Dec 31 — 48-year mission begins phased withdrawal through 2027; south Lebanon security vacuum; no successor force agreed (L'Orient Today)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "Lebanon",
+    "headline": "Update: Lebanon 2027 budget not enacted before year-end; PM Salam confirms no new taxes in draft; GDP -6.4%; IMF aspirational Q1 2027; fourfold offshore tax still in Finance Committee (L'Orient Today)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "Real Estate",
+    "headline": "Economist Dec 31: TSMC silicon shield faces cracks in 2027 — chipmaking competition reaches data-centre real-estate; AI boom vs crash risk (Economist ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "Africa",
+    "headline": "Economist Dec 31: Chinese firms bringing development and disruption to Africa in 2027 — factories in Nigeria, Ethiopia, Ivory Coast; industrialisation wave (Economist ✓)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: Dangote Cement $160M plant, Ivory Coast — operations now beginning; fire/suppression/BMS scope (Construction Review Online)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: Ferkessédougou Regional Hospital, Ivory Coast — 150-bed PPP, €80M IFC/EBID financing, construction and procurement phase (African Business)"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "bd-lead",
+    "headline": "BD lead: La General Hospital Ghana PPP — 2024–Nov 2027 tender window; fire & MEP scope; L2B tracker"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: Nigeria NRS fully operational from today Jan 1 — NRS replaces FIRS; VAT Modification Order, WHT ₦8M, SEP Order and e-invoicing phase 1 all live now"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "direct-impact-nigeria",
+    "headline": "Update: CBN payment data-localisation required from TODAY Jan 1 — only 18% of institutions ready; first working day for remediation Jan 2"
+  },
+  {
+    "date": "2027-01-01",
+    "theme": "direct-impact-lebanon",
+    "headline": "Update: 1% CGT on non-residential real estate expired Dec 31 — standard 15% rate in effect from today Jan 1; window permanently closed"
   }
 ]
