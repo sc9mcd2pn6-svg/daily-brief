@@ -1,75 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "theme": "World",
-    "headline": "Iraq PM Ali al-Zaidi: Economist leader to watch in 2027; gaining from US-Iran war; 77% satisfaction; Iran trying to undercut him (Economist ✓)"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "World",
-    "headline": "EIU Liveability Index 2026 — war in Iran depresses Middle East; Kyiv 166/173; Europe 4 of top 10; Westerners fleeing in record numbers (Economist ✓)"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "World",
-    "headline": "China nostalgia boom — citizens seek refuge in pre-Communist culture; government bans city rankings scorecards (Economist ✓)"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "World",
-    "headline": "Dutch court suspends Meta AI glasses sales over GDPR privacy concerns — Dec 25; single-sourced"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "Lebanon",
-    "headline": "World Bank Dec 22: Lebanon GDP -7.2% in 2026 — worse than Aug 6.4% forecast; war, tourism collapse, displacement"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "Lebanon",
-    "headline": "Update: Hezbollah standoff Day 5; UNIFIL mandate ends 6 days (Dec 31); no successor force; Italian residual presence possible"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "Real Estate",
-    "headline": "Westerners and Dubai expats fleeing in record numbers — Economist Dec 24 special; consequences for origin/destination cities"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "bd-lead",
-    "headline": "BD lead: Nigeria-Togo twin data parks MoU Nov 26 — $30-50M initial, joint company Q2 2027; Egbin Lagos designated national data park"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "bd-lead",
-    "headline": "BD lead: Lagos hospitals — General Hospital Ojo 73-85%, Somolu 180-bed 15%, Lagos American Specialist Dec 2027"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: 1% capital-gains rate on non-residential real estate — 6 days (Dec 31); today Christmas (closed); 3 Cadastre days remain: Dec 29-31"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "direct-impact-lebanon",
-    "headline": "URGENT: VAT penalty (Decision 1024/1) and salary-tax penalty (Decision 956/1) deadlines Dec 30 — 5 days; only Dec 29-30 post-Christmas"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "direct-impact-lebanon",
-    "headline": "Reminder: Fourfold offshore/holding company tax in Finance Committee — not enacted; monitor January 2027 parliamentary session"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: Nigeria NRS replaces FIRS in 7 days (Jan 1, 2027) — VAT Modification Order, WHT Regulations, SEP Order; e-invoicing starts Jan 1"
-  },
-  {
-    "date": "2026-12-25",
-    "theme": "direct-impact-nigeria",
-    "headline": "Update: CBN data localisation & market structure deadline Dec 31 — 6 days; last Lagos working day was Dec 24"
-  },
-  {
     "date": "2026-12-26",
     "theme": "World",
     "headline": "Update: Ukraine Christmas ceasefire ends amid mutual violations — both sides accuse each other of hundreds of breaches as 48-hr pause expires Dec 26"
@@ -583,5 +513,80 @@
     "date": "2027-01-01",
     "theme": "direct-impact-lebanon",
     "headline": "Update: 1% CGT on non-residential real estate expired Dec 31 — standard 15% rate in effect from today Jan 1; window permanently closed"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "World",
+    "headline": "Economist superforecasters: AI Chernobyl 'plausible' for 2027 — most-read year-opener; Ukraine grinds on; stock-market crash a real risk; Iran confrontation on table (Economist ✓ Jan 1)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "World",
+    "headline": "Economist World Ahead 2027: El Niño hottest year, France presidential election, next financial crisis, slimming drugs reshape consumer economy (Economist ✓ Jan 1)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "World",
+    "headline": "Ukraine: New Year ceasefire expired Jan 1 — Russia allegedly violated 346 times; Orthodox Christmas window Jan 5-7 next test; Zelensky '10% from a deal' (ISW, Al Jazeera)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Lebanon",
+    "headline": "Hezbollah disarmament stalled — Dec 20 mass protest outside government HQ; army says Phase 1 south complete; full disarmament refused; Israel still in Lebanese territory (Arab News, Al Jazeera)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Lebanon",
+    "headline": "GDP -6.4% confirmed by PM Salam; Finance minister targets Q1 2027 IMF program; IMF recommends VAT hike to 12%; FATF grey-list exit push underway (IMF, The National)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Lebanon",
+    "headline": "Beirut real estate: new developments up >10% in 2026 on construction costs; market 'out of sync with reality' (Ramco); Achrafieh recovering; still ~20% below 2019 peak (L'Orient Today)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "France",
+    "headline": "France presidential election year begins; Le Pen eligibility unresolved; Bardella rises; 2027 budget in effect (CO2 tax, VAT simplification ends); GDP 0.6–0.9% (IMF)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Real Estate",
+    "headline": "Economist Jan 1: AI-driven real-estate and data-centre boom faces first stress test in 2027; chip-war + unsustainable profit margins = correction risk (Economist ✓)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "Africa",
+    "headline": "Lagos data centres: INFRAGORA $650M-$1B AFRIDATA campus signed Nov 2026 at Lagos Free Zone; CBN data localisation driving demand; capacity gap until 2028 (TechEconomy)"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "bd-lead",
+    "headline": "BD lead: Irrua Specialist Teaching Hospital, Edo State, Nigeria — tender posted Nov 2026; fire & MEP scope; verify on Edo State procurement portal"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "bd-lead",
+    "headline": "BD lead: Hospital module renovation, Benin — ECOWAS tender, deadline 22 Feb 2027; fire detection and MEP scope"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "direct-impact-nigeria",
+    "headline": "NRS Day 1 working day (Jan 2) — e-invoicing live for large taxpayers (≥₦5bn); new WHT and SEP rules in force; QSS payment run must apply new ₦8M threshold"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "direct-impact-nigeria",
+    "headline": "CBN data localisation: Day 2, no grace period, 82% non-compliant; identify QSS payment platforms; INFRAGORA campus first phase 2028 — capacity gap live now"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "direct-impact-lebanon",
+    "headline": "Finance minister targets Q1 2027 IMF program — contingent on banking law; VAT hike to 12% recommended by IMF; FATF grey-list exit push underway; 15% CGT now in force"
+  },
+  {
+    "date": "2027-01-02",
+    "theme": "direct-impact-lebanon",
+    "headline": "Fourfold offshore/holding company tax still in Finance Committee — not enacted; monitor January 2027 parliamentary session for budget vote"
   }
 ]
